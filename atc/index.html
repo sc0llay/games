@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'self' file:; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/; media-src data: blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'self' file:; worker-src 'self'; style-src 'unsafe-inline'; font-src data:; img-src data: blob: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/; media-src data: blob:; base-uri 'none'; form-action 'none'">
 <title>ATC Radar</title>
 <style>@font-face { font-family: "Plex Mono"; src: url(data:font/woff2;base64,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) format("woff2"); font-weight: 400; font-display: block; }
 @font-face { font-family: "Plex Mono"; src: url(data:font/woff2;base64,d09GMgABAAAAACeIAA4AAAAAXcQAACctAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGkwbhnAchlYGYACEWBEQCoGKWO01C4QyAAE2AiQDiGAEIAWDJgeJaRv3SzOjdqPVaoYoqlZfEEXZ3vSy//pAO8K0vzAFg7BJmtHujnbVw9RtdddRFEV/N5i5W65Su3a0uGCoVEC8iQvvls/hWzB3SUk8uMbi8+4IjX2Sy/Nfa0+e+3r+7AYAqIM6ijSzYkdQPhWJkkgx9xDMrRssGSDIgDHGCrZma9bFNjIXxBhRBhZiFmZiNIqC9usrRn/hf5uBHyURddv7gCMPokCLk8Im8kQC0bvKaXXLcqB7NE5StrxIMOBYIcV7p6pT7euInK/8XUQIQLZtaElNsKbh71KaDQCYJXBwTgeOjLnQqO9/1++k3I0dc7BEY0xSp86QfgZ2IcTVlaUW/s9m2mo0GoMcUogvyK/fk3wXxpKL7mtmZc1odk8HJCmyzyzpDCJfJN+9ROu7lyeFGPfAwCGg0nYXwM5QpcpLhU2Rtk4V5p/3T+QDj+W36pVeguKAlyzNl21r1iQgbMMWNLbQPT+Ps9z/7GapCVVqHCFkQ3hSo/V/k2NstsB9tUuXROqB4KOi/qcLlldpLMsKEpe3B4g7jQPiAQfEow6IxxwQLzogXv+hQgKyDGiJSZxwwbIOVSH88CMz8wDnmtgWAqSnuqMJYEBhfBY1VSZIy/ixAGbA8oQ0Vq6BM5//WCrZFSxI/CLtHjgE+NuoN5751fe+9r07rrnka2d93xGjyvxXJx213y5brBNujPRabC57offYchCdbJyWZyKIUUg6a2hxdBQUZ2K2T4BKT6NXVFiDeTgD83E8VmORZHpLFzARyzCPcGhofKukG5JLWI4piFxUlpcBTLQNz2bNUss4VrB645okouOKuZiH+ViAhTeuSBT27xXfMwQhn1JOOm8BWQBZAkGBeRvJR8XPoQgccQt3iZxaAiNOTvnX4iVPQq4bqFGTPbGhumhxut8pJj9D+w2dxEsg0QELNmGMlW13T6/wcTwWYCV+iJm4EdNwJOZgOc7EPCzGIkzEXCzDFESm8SmKJYhlOXt5K0NZDdutvAMJeiofBLNAqpPp8GWd7uS+hmXOaGi65MJSyxkieMollsWnoZktY/lLL21sAWWDA7ibmhtBQe7HVmwOZB3A29nYBhwsh7IBF5rU8ZTmasozFSxkomVLWFFZVUcPWJeYxGZs4ljjtazlAoMgIEgI6u+Ssbrt2ozPHhEm9qQFtqwebe7/u3apk4NhrDArmv0s3GU0CvUo1KZwlXCEn6zyNUmVTjrqqi/+RioJ9anB7YmLhiBBtB/99RcM+ZSkwkY66ajnpKx/xcaPpVwnHfXnI8Y6y83Xo0ubIK8SORwMFIRYKD56hbXepo/fhNVeLYr+LLj+JD/6o1Tkb0rKfEknnXTSSSeddNSjELO9QMjzzZXU4GgxdkRqaMPxrwoIFmKK6uTKZH0SwIuOwh17QIpLk0h5JJX6QWyLcCxnQ5uSVU9V6kjDOHnLosqmasVmddFZQYIKFIIwjnAIygfh9khYO1VURWDUrbgocNyTyYWKIlmKCkMjULCwcFCtG7gSsC35vB6zuUh4Hth0hkL+/05gCiTuYgB5CKCmsCHAxsJRYOXVhQtUkKnxSDqwFRZdwU7k4sNaolqXqT5DBMmt0/VljdT3DRIODUeFp26MIeFIBBKFRCOJSAqSiXSBTCEvI6+gjKXEf/4MVrAxPgW9Ul6TbIkgOXUqRBFoLRy5chwJS8LvoJAk/7AnIRGAmfFQYGwFGH7g/0MrKaU4gf/+C4H/vkQgwGcnFLQkQ8q3Pznji3dqJksQcCjgQsBVgKtNALI7WZ0dqwB7J9uH735ndcVcOsxWQydTmXLtxu8B/82tvOycpphsqlJ6FXwqdbL4G8TFalUbl3hFZpilxxx16v2pQZMC0xmF/KHFRDfd8pfrgqb5DN7UrNATv3mqxEH77HfYAYcccdRJxw044bRBQ0455owLzjrnC+d1uWjYl6646prLtltgrnkWmW+hxZbotcxyK6y1ymprLLXeZhtstNUmk2yx20679Nljh70u2RYoJBwSBoGBE3nkyJItF0Sz1LJWBhvDSpC1AWpnINsAqy0ArP0DMN0J1JsAqq5n4G9jlXA5j16sw429LR7+5tKTjq2OMYabTvv0aHkM1LawovL58wKgyRDY2/Cmasyr2qSUI9WF82qFGXvdXk5b5AlWDq9/QZXavLJaNY/ckIYFN6gxOWXrGBke0yMzReHjDuRcQ14O/K4361ebnyekL4mlbhjuZ2XGnX3Vx2Z9qmuooxq3gWhoLQkaI0RWVtWLujomv07S6Jo+1NAgqE5KMWgWu2MHydohUg6SM3mKdEckrW5DdXWV7FD/pHy+pmbOnNNqIV/i3QXZhqzfX3MvW18/kF8dZIWbEaKmj3A/KDMkIfHjXjVI9q0ZPm5YVXV2kqidPUoS92GWtcOH5mWdu9CTvYjqKUP9uN8EISUPGMvuYF/W9pHSl0ehTKaP0PrqrPDB/kIesE+9zwW/OHltuDpT1e6lhZecBtABRhG4cWHHjHIYZUjA5UDQXjkjKAmxXaILOKLb0huPazwju2Qq5vnLiA587haFAfNWdpgWxoUg5m5PnEBAthK0cCFGOQAfQxG+nrvBk1X1RAnqss8TNWVyXKeMAmAMgfuaFIzVkBWvZws7hOUU4ZalPn7PAgKyOEGxvSy8x7tLjeeZeGqU++5xQp/5E8sxpu+u+ehDhjFiRx/SOZ/FH15VHQ7xivz2fipjRMeI4oH1ljwCo1SHCWhnzuyBOBl9lxpz/UpvmzY+T31Ac1pdq1tmxL+vUx5dWcuqkcwmIIvjbgYdZeDD8xu8/1p2l8Fxl9/fUIxWNDDayeMWzdSH12kuYPsOBa17gPMiA3ywB7w/oxfcyMNX/AKLOHdv0p0Rprt7dE3ExOaroaCEsodrffvwquJemw+dNrwCEOwwj+QVcdgpR83z53G6GLew1lClNLVyIwdfcU1UpAJtujlPrRgxpFT82dgVRkS2xfYYI4EebPPAK3VErdz8ExW4lSvlDy6Dl3nil066tnJ2I09ECN5qwmR+iK9d/VURn7sXvgnu+ct9dflPHi5+CvwWdDjtgYAv7/4OcUq0B955Q8KCV+8yazwhOxSRGphmhystEWJml6rYMRJcg7EHp9o3By4YKSCjpbcUOuY0ux5ElgpF0hwoSAAy4IYbDR5CV2CO5V6fh/l4pQk7Kfb6Sm7XuRAsp62AH3RmTVQjFclmPSBsWGIfciXusmqF4cG8AeOwv1z74v2JXUoTZqDVKTcu3uW6l497QQ3rfBEDqNESsC170W2mZeq+koI6Z2DUMe76QkaEQCuVN6wCNhmKpQB3IPvQJylj2WXmSvsZz3JLu/QztfnnOmR6p8xSyahy95m1ho0zYPxefCyk0QdvhkEn2FkVQp8ejWkcHl952OihwIgdBoJ2TtHvQvF+cv+2WJU8rY8toLs37+Qteuf/ViIwlz80VQzK/UnxXhpjqK6jAV/5J/Cjsiaa8Fp81xKqRp4vWwVvqQqDgvy5rJwewFgz1Pfn/G8xp1AR6vpKxcZLi0+Vk759eLG3Kp5a0szC2YujtcT7a2OHKKADbJyOGToSkAP6mj5lPq6QYlr9CJt0rxHRGMkcV7V5cgfjqVmmrR5g0YOvKGIGNBeGMTigE0dYXGRvVYuzLRcoSLETo2glZE1KBq1W2lqzckCO8ak1tIh2V8/NoNRCD+2R/L1nJjJ0mjwLjtz7QJ2ffOikhW9lT49HsWBTls7jS+c0EKgFIYDuqCA0zKZ7YtQiV6H7NNQAA3P4bqFDXe0BuQxxlcB+JxAmNxdX238+f77EvliLDJ+E4phdw32HcvLeSz4vZdT7LIIuy+DlFYKj9kAgiCtX4PKeM9kzeagXyA5VGL1zsPcgNErqlR8b7nMO495X4qtvuGTsfoIg1H/zH+Ff/Kc1kdIDd6oNEhELRrAGRTd7Lxygq7mqZkQTBUpl+l9O+6Aeg63lvORohjHkIX9H95DKOiPLjh86uz8dHYytgrvctE+Nu7L+GRiXDrIzkztPbG0F+K3C03Op1M9atvQBuI7iAmnN9T1vkoPHq+IwIEHcFrevhixKxKffX8qHzgWV/eNylT96Z6s2D+5iD98OJXRyVo86toQmVmq0lxKYeWxAwCnWbNkhtKQMaYiSB9pzoNygkoJoiNVrA0j3ZsokIR5wXUQEp7HR+KMSez2ORQWGKIoFXLDG74PI0AS40iFC/to4N1HMioHiqFSkgmntsLGUnCacwxQ2yICWeRx/FnGDofrts5VQBwDsl2oooraqklLC7umtMYR9YbEgApRt7J+2BG0Qgi1hO4bQViIARf0BVKz2+D3X9e4OmhoEeo6OPatPe67afCyX69tD7MlK6uwDH4XHYW60jFrYJ8YsMrys3dhohHN6XK8tFRTL0+mpGyyFYIvYw94Kn6ruSVG1o6lwfN770MnocU2zPiHvUywuFxNGL5DcWz/YnaHKF85kIQlht1hguYQjXoln1ySjrsbZJwznve8GgVrK/nTs/CFpBphzy7aUxaGAVlBbKbRBLDBAD4T9TMsZGvuHZILDxyaYpw+ie8spdORiKioiLCwoOAHjiMONh/WNql/87l6g1sM7N9Ir7vylmcGoPdzhjBG2yfSN1dnMGN1Nx+eviQXqzd4Tc/jBaeTsX8/calJdN9wyDh1tJcUxNEb9MqQUcjZrFEQ0L/oqo9vKHCdATSbA09LO9yXCtRcOnco5Jb58toON1PGZYIQ8UNqfgogd+Y1qyWllJ8GmaehgDwgccdktBU7FieWRWQaicRB52QEhpwaijHvTMPlQxl6CSLxr38V54o/lQi4YxkA/NAcWBsmq55gVbk/RPR1zMGmMfx3g0PDYOp2qPzakPfDMHYozhjQEyKiWWHYYIoH2flzjQzOo38vUYk5LeOHOMBWPK+DsylavLeAc9YaB7gPEzYx753xbsPn2FXOIGHUCAZtkgefSIiNS0gGjmqL2HBTY82hgCZy/fdejfGb0dXEQUXLqs1G4B+WxLtvfAPaDIkIblUYSIikmHQgOZU0q6kX3u9zrXWZmV+rzxyO5s7Nfbv/4gn/LgsZhLU7LqgqECYaNVcX9w2RaO4UGu1AX1hj0BAP9PV7ZzSLnQZ88GEZ8VIRwKWzv21IKnZRKFJY07BaVflhSNv1ZmQUYHaGU9VUHt6OJnp9oouyonBY6VHFijDhlUNrZJd46m/XhJ3VuL7+4f2j1QLQmGNFBuAgYciESG6tb5x7q7xSjttg4GSFraickr44XVC1UdNv+WVErWQ4b/zHjqmWQf22uCx01zqQI/mWAaAFdMBqi3trbf1mt1F71QOg22uDI/F39UvrbULbf89+leacNEr3E45S9XVdWB17wuHbYT9lilbs0277hcSlF8D5DcNxlU3cFFfk1bRUVH9VVdCf3GtVcVG/AEH8Cy0sQbptUxbGRRIbkgGluw6xilZztbkRpN7Q7WJwQvAQStiWAS8EEmcqozFGqjMD0W7eSnJsIGE6dw1L7ohgvIuO84GwjU6BFK8upOjPFp9EQ8LytjKrM8RlXeyV3GBy5Si8vkKkMSm59WKVsVZ1Jm52i7H70zpGiNZVUnZns1WgpPq25hCqXFadpjORKBSsYJTObtHwTrdlmOxmUl5zJ0BtliBcomUoPHP5Nit2B3XnEMLGfejBwbtI5dAevwJdAK8menbnEUh6zZDKenXIN+V0qiUZdC/tK5JGzCYbFHqxAvDGBUJtaXtUVW8CwiRILGRdlPU8YA/TByrHYEVJnhhPze/54RqJDePQOOfmLjNzWLZ2CH2k42o8Cfj4h4PitWwlDWVTazAp/het8IC3VGPmlqPjibuDMTTcnY5PN6fPZmvBmr2JvgLV5U+AqqPB+FfZdoFinMbscl2N9eKxXHGT+1n0U7sieOm3ljWu/ytbueDs80A2s/h24HYG0aTsDw4AKDVrhR84z6d/XwS5SeHJBdlZTfWX6jKTE18T2oHO0J2EvFzih3aV6XQZgo5VlNVigqFE4M+TVUq1Bn6X3ZdLNFQSm8O5ST7GkOiO31RstN1yS3zkOf7eiOwAWIYM9NePpsglBhd4oOdgf6AdMdP4kMcdh/JBDlfI3k/G+0ZzI0Yu/HKNlT8gPOuuY8QZ7oS1N5lXjO0azI6HZe95Py+oqAR6H2aWJWxWoIa4hTRk/cC9wT0GnARaWQGKPs5t3Q7vBTyfDZ5tG5GcQH1j59IsZiApvYO9Bmfd0mj73mLOnRh++XtmFUnWtB5TzsOP/rVCX8KwIBcps7vE/zqN7LbV8GwIA7ik4Gd7ze6XJnKGrCEyi1d7+f677m4ztCMgCtka2gBI4tvwlygiAC/zDt3mHZ34xOHBpkCBDZuK3Ac/gR1/Qm69SWCthb2xuGwdvMTqSeZG/VUjrhGRBndT/dQ5fQuWReVRJ7nWgRs/rOXVgf8/peWJ38lKqafd4cm3SwRa8SVFbMqFEUWvCtxxMqh1P3k01LXUnA9vgd3Nn9u/ZO/Po3O9u19lM5SUTi03lNs8zkDs0GMoYYIfY5zNCIHfoasg8QA1ROWBHFXLm6nIyORga2nN02qlZYnfy9DRT33hyAHUwB6+X1pa0pEc6vvo3TSY3iOXTKkcbO8Ey9g3OjKEZlBuUZWPA7d34+0bv6QzwafAfHtGx/dG9FflafGNyupIWPBOkj8q7X4UARmCrvPeagAKe1b78cu8I9dGKXuCXZm5JCBw3wIZRs2smjuIHZmwb2lAFENVg+VAbOD0a8allaOsAmgBgo00+vq6UMKsgnzAb4IwzzZ12Zt8+mtScYOrfFyJt6eNLMmotlgxgwGeCrCFUTUO734+zo2Z2RGeDZIRH441IGkD4wByH1qGhB8f6TqwVwtdKiM83e/M3A4Kq78/Ixu2y1OmjelOWzoz2BAPi3vEjIBVdMlXd5s4OlbDEqk8i1t9z7eiqmOyg3T892J4zTqTKzD7soknaKhh/rbVFlsQU+twCcpZeUUUEIZe7x30vRAuB84P9dJejj0brc7jo/TM2O2IbRfayNKeTgOGcsGMzuHN2cGlBlfAhQvSwsGpeZw703MHW+GXInSjzqq6ZozZA3hg27FHPR6pnGDh6nfNVE5Gaia7582/Unsteqe1UTUCoJxg655/PBS8//+osz+rTLEZoF2f3LcIv6GeMP9tLRjyhn9qLR2qhjq+zKWpKJ5f6MtumpfVS6j5MAmZf6uqvIihtOP8Otbo/27T/5rBnUwOgver66ew0iTs9QtgulK6/3srauvh2Lj5DVkAYIDjT2TgrT6dTlq/uKgdjNmu30hDsJUK+lb06z5l4bbE5Nl1ShH1LMbDI+VbUcdjjkoldVC7VaZJU4VVCF6b/LLLKMc8kUal0GQIk3yzUWRpB5RxjC/7i9psVNRVz8l5960ICmFUX8xx5/Jj9NZHjSllNyhaLKYUGXVWqVpCJWXH2zwpH/0X5rRSVRidHSv9TcKrCgtFJc7YCLlpdQdNbKH6tM32mram48MbRl94sWy6/5HjrimMhEoXjTKkjeoSS1EKDtoKiqFH9qIhUvFbK/1t/9f0I+v50/9Xd8vJl2zsrYKM1lQS9hGznmDNzf0bm6DxqBtFwrjBJLi9MOkc0MNQ6Tw7y58xcM4ds10sqCeqA8hEPw3+gUj3gY3iPFGrpMk40e6lUupQdzVkGmP369DresJkJBI/21Z+XPmlK4z6x4C6aZyHGY61Mldz34S+ShUm7nW5OYqb1//z3uBLeISgpdS0JPmYi75sGfa7UBSfLORFxfdXWvBgTfNraBdleRE+WkuBP+fR80ZG/SsgwYQc439yc3Sw01RLW1beT1+sqKhgabSlVqceXiDuqVIitj2hKY00d6BVU0h5vQeDyHU4TfWgKJuCcrhhbzjHYUzOatQOEWOJSYiyBFKXUKaPA0vdTMqYA5d8NPzeAfxqKGg7ryQg7QnyKhNWnxHm7oBZGjU5gJkRTUwnrIoStabY0bcsZW+o9BS+37e/JqAbv98k6ZID7W1WGdD/4/JuulVadj3Syhvd0zA203NlLdBAMTc3hwk7jwePj1/n/s+YurpuxwnkEPGGecBkACW8TYmHhODB/n/3eEFwQ5eKPkWzpnBQTRU+UZHWtc4WViFXR6SUsXu+eBvZieSgTR01jON5vfyM4LBGf45C/WdyzgQw7abas3Vm2uft2dr66Jq1DW6X1sMElcrt7k7M8DaUasAVjy8o3LbLZWTbOi/N6pEW3790uAr1/bF9ByzxVIUeI2/WfdH74jRhVR2FRYYcq5kb4fOl/u3BCTqHqSNEpGX3iR+hPJNby2fDZy1mkn6AfJ9Jlp55tSzF/JLjmYVb0tFMdWLUY7eNgxW52xfrqlwyws9CWXVlYiLpt3dKaSbpB49JukNCXIIAJrGX7j1T717ADe9FkcWB0Xk9TzydhaW1TbSNOP7fgjzD654VuLF/oS1mpd839m8avTSXce2nH7Dtk+TcxPcNSEzUvzcRivF3oScQo6tW717xYgkK4v7DEMm7GXHeJU8qtcdM/tfkmJ+/MwL+feFnkh5QcgYD4w8895KV4gi/sL4KAHasNpWflcye6MrldDE7TFuu7Ml0xnZs9ERVQNYbUYpFK5GGDy2GKjp5pRV52eW0hG2v55W+63CJBOWh9/+BINrKJLKOk4AfsNLhVBtjFNEMyMdlApxMn7oImeo7BA/IxMENFKWECDwFD8AjCUu6fIb5wsIQCSWbwGEYpDnsMF4+Mx+GFoHD9E4fsZ5njSYCQq2iDzZlugj4IK4a6ezWH8isXBPuL9GXQzTPZGVeE0iyJW4NJfZ9GWXdfHWlnqKweo2Eb3XxujYUThXmAI55OZgF2dk6Zt7DQ6Tnzltlm2iKmgrmIhtIBu5CuT44xm8cMhfTCCFo+C876XAO471Pmd0wQDLKLVR3rj6pIvsPqMy1nLGziaACJe9S6Hky52l41K6a2paqHcrWua7BOPhdQnuPA3X+321CwYhX3yqK530kwv5+xarnzG0xKsn1NaeyYFk/Q9NwcfFSfH6gdON/yFgfU/9V+Xxv3PHC46nDL3Jx6oO77OsB+snKVw7FK85UAkLNXiSf++juOKDkRJ+ZwxLjEZBF7FrND9gh11MAfzqBNQN7ohAMvu+R7kDCoC+T1bCByv08DsB9Eza7ZOxjemFc4Eu5VjJexeyQSnRlsVl3w1t5gAHaTeKo2VCQydizCZYtExBd9QEB0vlPFosWXulgsrODaZQqZnZubAERrQ/mYmgWNjQT8DDb46p+6dZXlwt0FJzxP+0ZKxM25Oh2ifq8tfdpkRwNDlw6c6DlLTh04AH/Ac4S2+LymZ9Vq+RmBymI++3PeY/fjvJ/PWswqwRl5tfpZU54tHlin5VCK4Whondd+mkvjUjJ/L06RuoMyQ6Gr+wRPfEVOgu054V2biEp+UX3ia2RxG4BGuGBNCq47S2/PR932IS2pX3io+XW1VRF13lodokzwhzvrayv67Izq2MIaZ35dizc66HU3U8ePHM5Hh81krHl+9soRoPYdnnHY37a7ad7aJuTaplm7m9r8J7/RfA/moWVOZ2ZWWXYRV1aoIz7e4iH95dYouF+HQRn2LFdBV6N+dKyG7qQToxbn47qWBSQUcbaUDd33Byab+oSnTGU9oo0lbcdMoFr5zF4m3wo0Y0bhfGXqRfFAFoq2+dCEpalYfdq3WP6ks9vWv0uMWxgdOXDJG2WojK5f0DwKfGeAh4NuwWeZm1mGbdA4Uhv05lKyTFWRpjNSqtRyfKlE76RwFS5xly9MVbSmXPEkT8xx83dd/vbSy4KMaeukOr1WqfVl0s0ZAdX+CW9TcMeUIzQ0jj6zGKbYLRqnRZToZQwtWk5VVH7569tMONCJjKHfRhzxhYUuwDEbkSrvlVOJ+euY9YjJp6em0vnMTDlDT/GHC2eynHnTFy7I7XHlUz3Q4ssMZ25Xo/7VWA3NSU15PTUfF5xupgJb0f8Gz8ca7/6pOd4VNwvR1VVF9YsaJxi8KqtBmIHNsPBc8d55Z7/Z9ofJoTgFflykI+NpR7r3D871bbrU6+u9ucmXiK2wObxOoCyZoi1erKi7Dn1p+mwb3lm7ETTcOnrdI/UtYxpObBrvHQy4NXqfHnt/areZ+8MPzd4/vmz8d4CNzvUJc3J5urqbuGnZ6foxctpPO9w37QyUE0vkDpf+IJ7SVE2WT2zUk/GBpFnTj+7dM71/FrMSJgne0Qi7ubqyrdK/cHaQNTSje4bIRbDiPAJvsL1mxsLf6yUjPCpvRFIPHFdudIvHV8TJj420P8mlMJ/5YXcSrh0JSxjXBk7YLN6RAgahXVHJLrCAM7ZkT1sR6wE2LPEuJvl0rjvla6tUa7BqBFjsvaYyc/ogSGYSd8ZAY3ux2F2P2ie/ExtckvTU4VGo+SFVmKswE19S1m4yCAfKSfhvMOGJFEKaDbD9NmNJbs5H2LhHTm5Lq5I0j2akzSOhTRLzYs9EoCLOxP65AkN7im5mMS7XSgpiXNpPAB1uyPmzPTE8tgeDvdZpSMrS/nGLoNLJWfG/HnJXnNqtBYDulz7/a9V2ZoqYgcBg8AQFKWVHDDJ6RkKi/z66ZCpPZeYzSbMvQTErU9PtEqDau948a7j6m3RZui5zwkJY2QLA9GcMv5i9Q47DH0iAJQwmYs5bTYjIc7/odiMbYH1cKndUJLYaAcevM9tUqRXi76a2mNLzXJuyWtppnD6+2K4fTJ6fEJE4H49blxiRsA6UTQoZjN3A2IIuAGy/1pLBoqx8Cu2TEOgfVKoPdIKkD/p0JYWVy9QMY1eORcauxEJGLHLsysQlSbuu9XG7koDHwXntAueDKvxa5dWIA2q0ZKVnJWDDbOxEU0JzKcJcaEsBVjowZcymBDtqLqB5QMzPFovR2MiH5Q0EB2B5/Eaj0WJ59AhYvr30acblY9WJxcrY2PX/jqAMtIMpglXDrDIWuFjAfI9NwL5n5oV7CqbgVZOZVjHUIAFbnnnY4GICEnyRU9bp+ePbJn4Hxw/Y7JRUo46QojempmTN8AbcPixJLPl5uCCuPT4Lc2sxeIMpgN1aBGR3+ZPOHl0Q2zrBBDSxuaJt7eiUlu+JXAXw+7GzhHXJyT9M2aInpldMBBeZICkhCTDziYKI22ZK+ZBf+EHIBNhEbE68g/neHQCBQAQA5IxJZWjZy2ZK5Zw7GJVbxSpnMYfuT+C4zwCe8UgRxHbkWb+IuBVZ8YGSfXUa8PunwDjzoL+r/Ft/JnVr5UVEQRgcGISXhWjAageICohPFHf0yFwDd+yZ9Xb3rCI36AZAekA89pxFi+SAufa8lY48MCuJDvI/TxagMj+UHvZXtq42ZGtImb8hjmP89cdU+Y/yT+Xfyn/x7/a/Yp8p/1H+qcFDyHCtG9seyCXln9pKWDfWxqSDy8q2ci4p/8Qx5G/mh1mHbc1cKP/UEmAdGHeMvwL8pxW/nUQCZbQSrYxSjpERWwB+WSMFQuGORIdTw2vDaGVUflrKyjRlmiLNnogq20xxJN6WRFMuZmH0YUcJGUGYnx/ph3d2zlfJL+ZmbOVOGwAx8l/eEh9aVSYfub5b/A752PW94nfIJ67vur7n+n7xO+RT1w+K33H9Gfnc9T3XD1x/XfwO+oKqRX7/n5M/yJ/kL/S3V74KKx/3AdTGwL/Xx/qX9D4AbNR3/gS4x4dcSbMb/ZSFFQ1eaShrYIO3Zn9u1yOCnjUGuRFnjfqGimT7hrAHJR9JEZYeB7JPrSEN8ec1rFvW0ZI0oi3yuOoXW3cFkiKyCltkLkZ6gdoWtkioeQk5xapS8O8ihqpskUahCmRBUSrZInNpREplU8INdG8LH9+GiQwc1gLq/ghFF+1UQ3LF8jWVyIB/ASG3f1mQAf8CIKNYQxaldbTEKpEBIzFCGoRTiQzkUBRJnQyeWAFsdvydd15UorfiMgqnQ20K2SbOvRyOKnBy/DJC1WTVuDY8VahfZl9YWgsn4hinLPo3EATljd3xtzKj+g2JCn8G8PG6P8OnH37wf/esexoPWEaBcLllRZ1dsZgaBtn7yNpVhERk0pkzTknpSTh5lXKxRbXF9yldl4HJgiYapRSIkkXIXm4Pk5E7gZ0/vu1OE5eSKolGrLGiIeNzMHAR4RPppFgx/aS3rEcVUG4MpWPwwXz7DRPktqe3dWpK2l3BzeCEbF+omKpxDxxiPrHAAzpFm94U3QMNKNBImG8N3k6UDzfaYJIykuCjQpB9RXAu/k6KI69SzhU/ghDFxryzYFLORAknnOhV7srNuEorGcbK2mkAyWmrtRbbMjtnm936HGwXfsL5N5zGqtNqXb3Kcx1peGTtcxkYDhTiccE4KwxgujlZqNbCqDwjB4EwQM26kLXzJ5Z68GOPbHpwqSvGFRPKLnauJ6vG9oZWLSt6ZtVmX235k3vVhTWVrTrbmlisiFHgKh1TUQsFXmI7nzb1UnScDq52EeLXs1mbWjweFpnsDFyyhARM4NKsSbN0uQIa1TNoFuJXIKDNnzpHJRHiEg10ZYCzhkQZCuUEanWefau1+Xp9/KSyc5IwcqjFxMWStYtLc9KUT0CKFIQxRJuNcpHoFdh8Elu2ayLAKCDGmbAf91wy2FgqnmM8h/zEAw5PGDiChZWNnYNTJhc3jyzZcuTKk69AoSLFSpQqUy4NFQ0dAxMLG0c6Lh4+ASERMYmMWycIlf1/HwcjXoJEWElwkuGhbCYm4eAl/Qxi7ZNijA1FWHjNCcccd8llZ52zx17bQT2BAm15B9KpUGUsrdOBgqUu8sxscy0w30IbbTIjMAgcrGB2iGrRfrDCOyeREJF9YY4dzpgZBLgBwoPqNQgJatJoi2YvtGjTrtU3OowzXmeQ4BoTTTJZl62mOGKeN6bqNt00rwwZdoXXAT4HLeUPCnwl4Kprrrvhpltuq3HHXbXuW+aQw1574Ct1vvbSau998DEREDQkEhIFiYaMuYXIH0wwiU9CEoNNUnBJDj4pRkMI0Se/hxRyKElNWqihhR5GmGGFHU7SfWfEYnMXMXrPCzc8E34EEUYUcSTJiDSyyKOIMqqoo4k2OogeYoAYQYsJJGZENbc61MEXIDqb6vl8vUktIxQKJIvxRcJKEfQxg3RmjXyhSAo3+YLVHah3XKO3UhmEbG4KjKo7xhsy4u5RrOxD3VbKM66pH8dZtL1+AruJllpn98RS64s21Tep4ektXSjYiIJBBWsysBoDAwWrecCaDAwMrMYWLyyQiBQREwnJIFIiI3KiJ3xiIEZiImaboJtcEy3TGoMB2MhFkwdETGREQPg2+bUKRVH++sAnLYys9nV2BDTjh84sEIjWG3/rU1JER33IH/geFy+HQUb4qS3WYigc8zqufT57muk+1L3OWE2PTJ+1C8e2jP9ZDlQcRlw2mOnZ9DS+quSbAAAAAA==) format("woff2"); font-weight: 600; font-display: block; }
@@ -107,6 +107,8 @@ button { cursor: pointer; }
 .strip.alert { border-color: var(--warn); }
 .strip.dragging { opacity: .35; }
 .strip.over { box-shadow: 0 -2px 0 var(--sel); }
+.strip { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.strip.dragging { box-shadow: 0 0 0 2px var(--sel); }
 .strip .flags { color: var(--alert); font-weight: 600; }
 
 /* ---------- bottom: comms + command line ---------- */
@@ -680,7 +682,7 @@ const OPERATORS = [
   { icao: 'BAW', rt: 'Speedbird',  fleet: ['A320', 'A321', 'B789', 'B77W', 'A388'], w: 5 },
   { icao: 'EZY', rt: 'Easy',       fleet: ['A320', 'A321'], w: 6 },
   { icao: 'RYR', rt: 'Ryanair',    fleet: ['B738'], w: 6 },
-  { icao: 'LOG', rt: 'Loganair',   fleet: ['AT76', 'E190'], w: 3 },
+  { icao: 'LOG', rt: 'Loganair',   fleet: ['AT76'], w: 3 },
   { icao: 'EXS', rt: 'Channex',    fleet: ['B738', 'A321'], w: 2 },
   { icao: 'TOM', rt: 'Tomjet',     fleet: ['B738', 'B789'], w: 2 },
   { icao: 'DLH', rt: 'Lufthansa',  fleet: ['A320', 'A321', 'CRJ9'], w: 2 },
@@ -730,6 +732,7 @@ const DEFAULTS = {
   voice: true, voiceAtc: true, voiceCoach: true, audio: true, volume: 0.6,
   style: 'phosphor', scanlines: true, noise: true, bloom: true,
   vectorMin: 1, trails: 6, rangeRings: true, showMva: true, showAirways: true, showSidStar: false, showTerrain: true, satellite: true, liveImagery: true,
+  imageryNoticeSeen: false,              // the one-time "streaming imagery from Esri" toast has been shown
   uiScale: 1,
 };
 
@@ -798,6 +801,10 @@ function sanitiseProgress(raw) {
 
 function loadSettings() { return sanitiseSettings(unwrapStored(load('settings', null)).data); }
 function saveSettings(s) { save('settings', { v: STORE_VERSION, data: s }); }
+// L20: the first tower open while online with live imagery on tells the player tiles stream from Esri (shown once, ever).
+function imageryNoticeDue(s, online) { return !!(online && s.liveImagery && !s.imageryNoticeSeen); }
+// U15: the window.__atc start/spawn hooks are for the verifier and tests (file://) or an explicit ?debug; never on a served page.
+function debugHooksAllowed(protocol, search) { return protocol === 'file:' || /(^|[?&])debug([=&]|$)/.test(search || ''); }
 function applyPreset(s, name) { Object.assign(s, PRESETS[name] || {}); s.preset = name; return s; }
 
 // ---- progress / unlocks ----
@@ -815,7 +822,7 @@ function addLandings(p, n) {
 }
 function nextUnlock(p) { return SPECIALS.find(s => !p.unlocked.includes(s.type)) || null; }
 
-return { DEFAULTS, PRESETS, SIM_SPEEDS, STORE_VERSION, unwrapStored, sanitiseSettings, sanitiseProgress, loadSettings, saveSettings, applyPreset, loadProgress, saveProgress, resetSavedData, addLandings, nextUnlock };
+return { DEFAULTS, PRESETS, SIM_SPEEDS, STORE_VERSION, unwrapStored, sanitiseSettings, sanitiseProgress, loadSettings, saveSettings, imageryNoticeDue, debugHooksAllowed, applyPreset, loadProgress, saveProgress, resetSavedData, addLandings, nextUnlock };
 });
 __def("js/data/geo.gen.js", function () {
 // GENERATED by tools/geo.py from real elevation data - do not edit. Real-world coast, contours, spot heights and MVA.
@@ -6428,7 +6435,28 @@ function jetBridge() {
   return m.done();
 }
 
-return { MeshBuilder, airliner, turboprop, fighter, straightWing, flyingWing, dart, triangleCraft, saucer, gear, unitBox, house, hangar, tree, tank, pole, windsock, radarAntenna, vehicle, jetBridge };
+// Instance rotation as a column-major 3x3 written to out[o..o+8]: rotY(-yaw) * rotX(pitch) * rotZ(bank), all in radians.
+// The mesh vertex shader used to rebuild this for every vertex of every instance; it is now computed once per instance
+// here and uploaded as three vec3 instance attributes. Static scenery has pitch = bank = 0 (a plain yaw).
+function instRot(yaw, pitch, bank, out, o = 0) {
+  const c = Math.cos(yaw), s = -Math.sin(yaw);                 // rotY(a) with a = -yaw
+  if (pitch === 0 && bank === 0) {
+    out[o] = c; out[o + 1] = 0; out[o + 2] = -s; out[o + 3] = 0; out[o + 4] = 1; out[o + 5] = 0; out[o + 6] = s; out[o + 7] = 0; out[o + 8] = c;
+    return out;
+  }
+  const cx = Math.cos(pitch), sx = Math.sin(pitch), cz = Math.cos(bank), sz = Math.sin(bank);
+  // T = rotX * rotZ  (columns): rotX = [1,0,0 | 0,cx,sx | 0,-sx,cx], rotZ = [cz,sz,0 | -sz,cz,0 | 0,0,1]
+  const t0x = cz, t0y = cx * sz, t0z = sx * sz;
+  const t1x = -sz, t1y = cx * cz, t1z = sx * cz;
+  const t2x = 0, t2y = -sx, t2z = cx;
+  // R = rotY * T, rotY = [c,0,-s | 0,1,0 | s,0,c]: row0 = (c, 0, s), row1 = (0, 1, 0), row2 = (-s, 0, c)
+  out[o] = c * t0x + s * t0z; out[o + 1] = t0y; out[o + 2] = -s * t0x + c * t0z;
+  out[o + 3] = c * t1x + s * t1z; out[o + 4] = t1y; out[o + 5] = -s * t1x + c * t1z;
+  out[o + 6] = c * t2x + s * t2z; out[o + 7] = t2y; out[o + 8] = -s * t2x + c * t2z;
+  return out;
+}
+
+return { MeshBuilder, airliner, turboprop, fighter, straightWing, flyingWing, dart, triangleCraft, saucer, gear, unitBox, house, hangar, tree, tank, pole, windsock, radarAntenna, vehicle, jetBridge, instRot };
 });
 __def("js/render/models/kit.js", function () {
 // Shared kit for the high-detail tower models: smooth-shaded surfaces on top of MeshBuilder.
@@ -7164,35 +7192,59 @@ function loadImage(src) {
   });
 }
 
+function b64bytes(b64) {
+  if (typeof Uint8Array.fromBase64 === 'function') return Uint8Array.fromBase64(b64);
+  const bin = atob(b64), a = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i); return a;
+}
+
+// Height grid. enc 'p1' (pack v2, tools/geo.py pack_dem): raw-deflate of two byte planes (low bytes, then high bytes) of the
+// residuals after a planar predictor (left + up - upper-left; the first row predicts from the left, the first column from above).
+// Without enc (pack v1) the base64 is the plain little-endian int16 grid.
+async function decodeDem(d) {
+  const a = b64bytes(d.b64), N = d.n * d.n;
+  if (d.enc !== 'p1') {
+    if (a.length !== N * 2) throw new Error(`height grid is ${a.length} bytes, expected ${N * 2}`);
+    return { half: d.half, n: d.n, h: new Int16Array(a.buffer, a.byteOffset, N) };
+  }
+  if (typeof DecompressionStream !== 'function') throw new Error('no DecompressionStream');
+  const raw = new Uint8Array(await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
+  if (raw.length !== N * 2) throw new Error(`height grid is ${raw.length} bytes, expected ${N * 2}`);
+  const n = d.n, h = new Int16Array(N);
+  for (let y = 0; y < n; y++) {
+    for (let x = 0, o = y * n; x < n; x++, o++) {
+      const r = (raw[o] | (raw[N + o] << 8)) << 16 >> 16;
+      const pred = y === 0 ? (x === 0 ? 0 : h[o - 1]) : x === 0 ? h[o - n] : h[o - 1] + h[o - n] - h[o - n - 1];
+      h[o] = pred + r;
+    }
+  }
+  return { half: d.half, n, h };
+}
+
 function decode(raw) {
   if (!raw || !Array.isArray(raw.dem) || raw.dem.length < 2 || !Array.isArray(raw.img) || raw.img.length < 3) throw new Error('malformed pack');
-  const dem = raw.dem.map(d => {
-    let a;
-    if (typeof Uint8Array.fromBase64 === 'function') a = Uint8Array.fromBase64(d.b64);
-    else { const bin = atob(d.b64); a = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i); }
-    if (a.length !== d.n * d.n * 2) throw new Error(`height grid is ${a.length} bytes, expected ${d.n * d.n * 2}`);
-    return { half: d.half, n: d.n, h: new Int16Array(a.buffer, a.byteOffset, a.length >> 1) };
-  });
   const at = (d, x, y) => {
     const n = d.n, gx = Math.min(Math.max((x + d.half) / (2 * d.half) * n - 0.5, 0), n - 1.001), gy = Math.min(Math.max((d.half - y) / (2 * d.half) * n - 0.5, 0), n - 1.001);
     const i = Math.floor(gx), j = Math.floor(gy), fx = gx - i, fy = gy - j, o = j * n + i, h = d.h;
     return (h[o] * (1 - fx) + h[o + 1] * fx) * (1 - fy) + (h[o + n] * (1 - fx) + h[o + n + 1] * fx) * fy;
   };
-  const [near, wide] = dem;
-  // ground elevation (ft) at a sim position
-  const heightAt = (x, y) => {
-    const m = Math.max(Math.abs(x), Math.abs(y)), e = near.half;
-    if (m >= e) return at(wide, x, y);
-    return m > e - 1.5 ? at(near, x, y) + (at(wide, x, y) - at(near, x, y)) * (m - (e - 1.5)) / 1.5 : at(near, x, y);
-  };
-  return Promise.all(raw.img.map(im => loadImage(im.src).then(el => ({ half: im.half, el, src: im.src })))).then(img => {
-    // pixels of the closest image, for classifying the ground (woodland) where the scenery is dressed
-    let px = null;
-    try {
-      const c = document.createElement('canvas'), s = 1024; c.width = c.height = s;
-      const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(img[0].el, 0, 0, s, s);
-      px = { s, half: img[0].half, d: g.getImageData(0, 0, s, s).data };
-    } catch (e) { px = null; }
+  return Promise.all([Promise.all(raw.dem.slice(0, 2).map(decodeDem)), Promise.all(raw.img.map(im => loadImage(im.src).then(el => ({ half: im.half, el, src: im.src }))))]).then(([[near, wide], img]) => {
+    // ground elevation (ft) at a sim position
+    const heightAt = (x, y) => {
+      const m = Math.max(Math.abs(x), Math.abs(y)), e = near.half;
+      if (m >= e) return at(wide, x, y);
+      return m > e - 1.5 ? at(near, x, y) + (at(wide, x, y) - at(near, x, y)) * (m - (e - 1.5)) / 1.5 : at(near, x, y);
+    };
+    // pixels of the closest image, for classifying the ground (woodland) where the scenery is dressed. The 2048 px image is scaled
+    // to 1024 by createImageBitmap (off the main thread; the plain drawImage path costs a ~0.35 s stall), with drawImage as the fallback.
+    const S = 1024, read = src => {
+      const c = document.createElement('canvas'); c.width = c.height = S;
+      const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(src, 0, 0, S, S);
+      return { s: S, half: img[0].half, d: g.getImageData(0, 0, S, S).data };
+    };
+    const grab = (typeof createImageBitmap === 'function'
+      ? createImageBitmap(img[0].el, { resizeWidth: S, resizeHeight: S, resizeQuality: 'medium' }).then(bm => { const r = read(bm); bm.close(); return r; })
+      : Promise.reject()).catch(() => read(img[0].el)).catch(() => null);
+    return grab.then(px => {
     const colourAt = (x, y) => {
       if (!px || Math.abs(x) >= px.half || Math.abs(y) >= px.half) return null;
       const i = Math.min(px.s - 1, Math.floor((x + px.half) / (2 * px.half) * px.s)), j = Math.min(px.s - 1, Math.floor((px.half - y) / (2 * px.half) * px.s)), o = (j * px.s + i) * 4;
@@ -7208,6 +7260,7 @@ function decode(raw) {
       drop() { this.release(); for (const im of img) im.src = ''; },
     };
     return pack;
+    });
   });
 }
 
@@ -23716,7 +23769,7 @@ __def("js/render/tower.js", function () {
 // streaks follow the precip code. Drag to look, wheel to zoom, the bar at the top picks a view preset.
 // Labels and the cab frame go on the shared 2D overlay.
 const { compile } = __m("js/render/gl.js");
-const { MeshBuilder, airliner, turboprop, fighter, straightWing, flyingWing, dart, gear, unitBox, house, tree, pole, vehicle, triangleCraft, saucer } = __m("js/render/towerMeshes.js");
+const { MeshBuilder, instRot, airliner, turboprop, fighter, straightWing, flyingWing, dart, gear, unitBox, house, tree, pole, vehicle, triangleCraft, saucer } = __m("js/render/towerMeshes.js");
 const PROPS = __m("js/render/models/PROPS.js");
 const { geoPack } = __m("js/render/geoPack.js");
 const { GeoLive, LIVE_CREDIT } = __m("js/render/geoLive.js");
@@ -23725,8 +23778,23 @@ const { HD } = __m("js/render/models/index.js");
 const { DEG, hdgVec, clamp, lerp, FT_PER_NM } = __m("js/core/geo.js");
 const FT = 1 / FT_PER_NM;
 const TOP_FOV = 12 * DEG;
-const STRIDE = 17;
+// Dynamic / static instance record (floats): 0-2 position, 3 selected, 4 flags, 5-7 scale, 8-10 tint, 11-13 body colour, 14-22 rotation
+// matrix columns (instRot, computed once per instance on the CPU instead of per vertex in the shader).
+const STRIDE = 23, LEGACY_STRIDE = 17;   // LEGACY_STRIDE: the layout towerScene.buildScene packs static instances in
+const INST_ATTRS = [[3, 3, 0], [4, 2, 12], [5, 3, 20], [6, 3, 32], [7, 3, 44], [8, 3, 56], [9, 3, 68], [10, 3, 80]];   // [location, size, byte offset]
 const MAX_DPR = 1.5, MAX_PIXELS = 3.0e6;   // tower canvas backing-store caps (device pixels per CSS pixel, total pixels)
+
+// buildScene packs static instances as [x, y, z, yaw, pitch, bank, sel, flags, sx, sy, sz, tint x3, body x3]; GL wants the STRIDE layout above.
+function legacyToInst(d) {
+  const n = d.length / LEGACY_STRIDE, o = new Float32Array(n * STRIDE);
+  for (let i = 0; i < n; i++) {
+    const a = i * LEGACY_STRIDE, b = i * STRIDE;
+    o[b] = d[a]; o[b + 1] = d[a + 1]; o[b + 2] = d[a + 2]; o[b + 3] = d[a + 6]; o[b + 4] = d[a + 7];
+    for (let k = 0; k < 9; k++) o[b + 5 + k] = d[a + 8 + k];
+    instRot(d[a + 3], d[a + 4], d[a + 5], o, b + 14);
+  }
+  return o;
+}
 
 // ---------- tiny mat4 helpers (column-major) ----------
 function perspective(fovy, aspect, n, f) {
@@ -23747,11 +23815,54 @@ function mul(a, b) {
   for (let c = 0; c < 4; c++) for (let r = 0; r < 4; r++) { let s = 0; for (let k = 0; k < 4; k++) s += a[k * 4 + r] * b[c * 4 + k]; o[c * 4 + r] = s; }
   return o;
 }
-function project(m, x, y, z) {
+// projects a point into o = [ndc x, ndc y, w]; false when it is behind the eye
+function project(o, m, x, y, z) {
   const cx = m[0] * x + m[4] * y + m[8] * z + m[12], cy = m[1] * x + m[5] * y + m[9] * z + m[13], cw = m[3] * x + m[7] * y + m[11] * z + m[15];
-  if (cw <= 1e-6) return null;
-  return [cx / cw, cy / cw, cw];
+  if (cw <= 1e-6) return false;
+  o[0] = cx / cw; o[1] = cy / cw; o[2] = cw;
+  return true;
 }
+// position and heading (deg) a distance d along a looped polyline (P: [x, y, z] points, cum: cumulative lengths), written into o
+function alongPath(o, P, cum, len, d) {
+  d = ((d % len) + len) % len;
+  let i = 0; while (i < cum.length - 2 && d > cum[i + 1]) i++;
+  const q = (d - cum[i]) / Math.max(1e-9, cum[i + 1] - cum[i]);
+  o[0] = lerp(P[i][0], P[i + 1][0], q); o[1] = lerp(P[i][1], P[i + 1][1], q); o[2] = lerp(P[i][2], P[i + 1][2], q);
+  o[3] = Math.atan2(P[i + 1][0] - P[i][0], P[i + 1][1] - P[i][1]) / DEG;
+}
+const idCmp = (p, r) => (p.id > r.id ? 1 : p.id < r.id ? -1 : 0);
+const seedOf = id => ((typeof id === 'number' ? id : String(id).length) * 0.37) % 1;
+
+// ---------- cached uniform setters (P18) ----------
+// A uniform keeps its value in the program, so re-sending an unchanged one is wasted work. Each program carries its last-sent values
+// in p.uc; a program object is only ever replaced on context restore, which drops its cache with it.
+function uF(gl, p, n, v) { const l = p.u[n]; if (!l) return; const c = p.uc || (p.uc = {}); if (c[n] === v) return; c[n] = v; gl.uniform1f(l, v); }
+function uI(gl, p, n, v) { const l = p.u[n]; if (!l) return; const c = p.uc || (p.uc = {}); if (c[n] === v) return; c[n] = v; gl.uniform1i(l, v); }
+// vector / matrix: compared by value against a private copy (the caller's array may be reused and mutated)
+function uVec(gl, p, n, a, k, send) {
+  const l = p.u[n]; if (!l) return;
+  const c = p.uc || (p.uc = {});
+  let o = c[n];
+  if (!o) o = c[n] = new Float32Array(k); else { let same = true; for (let i = 0; i < k; i++) if (o[i] !== a[i]) { same = false; break; } if (same) return; }
+  for (let i = 0; i < k; i++) o[i] = a[i];
+  send(l, o);
+}
+function uV(gl, p, n, a, k) { uVec(gl, p, n, a, k, k === 2 ? (l, o) => gl.uniform2fv(l, o) : (l, o) => gl.uniform3fv(l, o)); }
+function uM4(gl, p, n, m) { uVec(gl, p, n, m, 16, (l, o) => gl.uniformMatrix4fv(l, false, o)); }
+const _u4 = new Float32Array(4);
+function uV4(gl, p, n, x, y, z, w) { _u4[0] = x; _u4[1] = y; _u4[2] = z; _u4[3] = w; uVec(gl, p, n, _u4, 4, (l, o) => gl.uniform4fv(l, o)); }
+// a large array that is replaced (never edited in place) when it changes: compared by identity
+function uRef(gl, p, n, arr, k) {
+  const l = p.u[n]; if (!l) return;
+  const c = p.uc || (p.uc = {}); if (c[n] === arr) return; c[n] = arr;
+  if (k === 2) gl.uniform2fv(l, arr); else if (k === 3) gl.uniform3fv(l, arr); else gl.uniform4fv(l, arr);
+}
+const C_ONE = [1, 1, 1], C_SOCK = [1, 0.95, 0.85], C_HEAD = [1, 0.95, 0.8];
+const C_UFO_W = [1, 0.97, 0.9], C_UFO_R = [1, 0.35, 0.12], C_UFO_G = [0.4, 1, 0.6], C_UFO_B = [0.5, 0.7, 1], C_UFO_S = [0.65, 0.8, 1];
+const UFO_TRI = [[0.48, 0], [-0.22, 0.4], [-0.22, -0.4]];
+const PAPI_ANG = [3.5, 3.17, 2.83, 2.5], TINT_DAY = [0.75, 0.78, 0.82], TINT_NIGHT = [0.35, 0.38, 0.45];
+const HALO = 'rgba(0,0,0,.26)', HALO_T = 'rgba(0,0,0,.6)';   // drawTop's stand-in for canvas shadowBlur
+const UP_Y = [0, 1, 0], UP_NZ = [0, 0, -1], ORIGIN = [0, 0, 0], UG = ['uG0', 'uG1', 'uG2'];
 const wrapPi = a => { a = (a + Math.PI) % (Math.PI * 2); if (a < 0) a += Math.PI * 2; return a - Math.PI; };
 
 // ---------- shaders ----------
@@ -24256,27 +24367,24 @@ void main() {
 
 const MESH_VS = `#version 300 es
 layout(location=0) in vec3 aP; layout(location=1) in vec3 aN; layout(location=2) in vec4 aC;
-layout(location=3) in vec4 iA; layout(location=4) in vec4 iB; layout(location=5) in vec3 iC;
+layout(location=3) in vec3 iP; layout(location=4) in vec2 iB; layout(location=5) in vec3 iC;
 layout(location=6) in vec3 iD; layout(location=7) in vec3 iE;
+layout(location=8) in vec3 iR0; layout(location=9) in vec3 iR1; layout(location=10) in vec3 iR2;   // rotation matrix columns
 uniform mat4 uVP; uniform vec3 uEye; uniform float uMinPx;
 uniform vec3 uShadowDir; uniform float uShadow;
 out vec3 vN; out vec3 vW; out vec4 vC; out vec3 vL; out vec3 vON; out float vSel;
-mat3 rotY(float a) { float c = cos(a), s = sin(a); return mat3(c, 0, -s, 0, 1, 0, s, 0, c); }
-mat3 rotX(float a) { float c = cos(a), s = sin(a); return mat3(1, 0, 0, 0, c, s, 0, -s, c); }
-mat3 rotZ(float a) { float c = cos(a), s = sin(a); return mat3(c, s, 0, -s, c, 0, 0, 0, 1); }
 void main() {
-  int fl = int(iB.w + 0.5);
+  int fl = int(iB.y + 0.5);
   vec3 sc = iC;
-  if ((fl & 1) != 0) { float d = length(iA.xyz - uEye); sc *= max(1.0, d * uMinPx / max(iC.x, 1e-6)); }
-  mat3 R = rotY(-iA.w);
-  if (iB.x != 0.0 || iB.y != 0.0) R = R * rotX(iB.x) * rotZ(iB.y);   // per instance; static scenery has neither
-  vec3 w = iA.xyz + R * (aP * sc);
+  if ((fl & 1) != 0) { float d = length(iP - uEye); sc *= max(1.0, d * uMinPx / max(iC.x, 1e-6)); }
+  mat3 R = mat3(iR0, iR1, iR2);   // rotY(-yaw) * rotX(pitch) * rotZ(bank), built per instance on the CPU
+  vec3 w = iP + R * (aP * sc);
   if (uShadow > 0.5) { // flatten onto the ground along the sun direction
-    float g = iA.y - ((fl & 2) != 0 ? float(fl >> 2) * 0.001 * iC.y : 0.0);
+    float g = iP.y - ((fl & 2) != 0 ? float(fl >> 2) * 0.001 * iC.y : 0.0);
     w -= uShadowDir * ((w.y - g) / max(uShadowDir.y, 0.1));
     w.y = g + 0.12 / 6076.12;
   }
-  vN = R * aN; vW = w; vON = aN; vL = aP * iC * 6076.12; vSel = iB.z;
+  vN = R * aN; vW = w; vON = aN; vL = aP * iC * 6076.12; vSel = iB.x;
   int mat = int(aC.w + 0.5);
   vC = vec4(mat == 1 ? iD * aC.rgb : mat == 3 || mat == 4 ? iD : mat == 5 ? iE * aC.rgb : aC.rgb, aC.w);
   gl_Position = uVP * vec4(w, 1.0);
@@ -24442,6 +24550,14 @@ class Tower {
     this.w = this.h = 1; this.dpr = 1;
     this.lost = false; this.lastNow = 0; this.lastSimT = -1;
     this.track = new Map(); this.ghosts = []; this.lineups = new Map();
+    // per-frame scratch objects, reused so a steady frame allocates (almost) nothing (P8)
+    this._traffic = []; this._byId = new Map(); this._seen = new Set(); this._holdQ = {}; this._tp = []; this._order = [];
+    this._ghostOut = []; this._gp = []; this._scr = []; this.livC = new Map();
+    this._opt = { ground: false, gear: false, minPx: false, sel: false, t: 0, seed: 0, phase: undefined, strobes: false, landing: false, taxi: false, parked: false };
+    this._ret = { span: 0, hFt: 0 }; this._pos = [0, 0, 0, 0]; this._ac = { fx: 0, fy: 0, rx: 0, ry: 0, x: 0, y: 0, h: 0 };
+    this._eye = [0, 0, 0]; this._sp = [0, 0, 0]; this._al = [0, 0, 0, 0]; this._res = new Float32Array(2); this._lightR2 = 1e9;
+    this._env = null; this.vp = null; this._mw = new Map(); this._mwN = 0; this._frG = null;
+    this.posOf = id => this._posOfId(id);   // id -> [x, y, hFt, span] of this frame's traffic (one shared array)
     canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); this.lost = true; });
     canvas.addEventListener('webglcontextrestored', () => {
       // every GL object died with the context: drop the stale handles, recreate the shared ones and force a scene rebuild
@@ -24476,6 +24592,7 @@ class Tower {
     this.dynLights = new Float32Array(12 * 4096); this.nDyn = 0;
     // the dynamic light buffer is allocated once at capacity and refilled with bufferSubData
     gl.bindBuffer(gl.ARRAY_BUFFER, this.lightD.buf); gl.bufferData(gl.ARRAY_BUFFER, this.dynLights.byteLength, gl.DYNAMIC_DRAW);
+    this.glReset();
   }
 
   // ---------- GL resources ----------
@@ -24490,11 +24607,12 @@ class Tower {
       [[0, 3], [1, 3], [2, 4]].forEach(([loc, n], i) => { gl.bindBuffer(gl.ARRAY_BUFFER, vb[i]); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, 0, 0); });
       const ib = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, ib);
       const st = STRIDE * 4;
-      [[3, 4, 0], [4, 4, 16], [5, 3, 32], [6, 3, 44], [7, 3, 56]].forEach(([loc, n, off]) => { gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, st, off); gl.vertexAttribDivisor(loc, 1); });
+      INST_ATTRS.forEach(([loc, n, off]) => { gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, st, off); gl.vertexAttribDivisor(loc, 1); });
       gl.bindVertexArray(null);
       return { vao, ib };
     };
     const s = mk(), d = mk();
+    this.glReset();   // ensureMesh can run mid-frame: the tracked VAO / buffer state is stale
     return { n: m.n, vb, rad: Math.max(Tower.radiusOf(m.P), lo ? Tower.radiusOf(lo.P) : 0), vaoS: s.vao, ibS: s.ib, vaoD: d.vao, ibD: d.ib, capD: 0, nS: 0, nearS: 0, rNear: [], rFar: [], rVaos: [],
       data: new Float32Array(STRIDE * 64), count: 0, ground: 0,
       lo: lo ? { n: lo.n, vb: [lo.P, lo.N, lo.C].map(a => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, a, gl.STATIC_DRAW); return b; }), vao: gl.createVertexArray() } : null };
@@ -24506,7 +24624,7 @@ class Tower {
     [[0, 3], [1, 3], [2, 4]].forEach(([loc, n], i) => { gl.bindBuffer(gl.ARRAY_BUFFER, lo.vb[i]); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, 0, 0); });
     gl.bindBuffer(gl.ARRAY_BUFFER, m.ibS);
     const st = STRIDE * 4, base = m.nearS * st;
-    [[3, 4, 0], [4, 4, 16], [5, 3, 32], [6, 3, 44], [7, 3, 56]].forEach(([loc, n, off]) => { gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, st, base + off); gl.vertexAttribDivisor(loc, 1); });
+    INST_ATTRS.forEach(([loc, n, off]) => { gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, st, base + off); gl.vertexAttribDivisor(loc, 1); });
     gl.bindVertexArray(null);
   }
   // Static instances are stored near-first (HD block, then the low-detail block). Within each block they are sorted into
@@ -24517,7 +24635,7 @@ class Tower {
     [[0, 3], [1, 3], [2, 4]].forEach(([loc, n], i) => { gl.bindBuffer(gl.ARRAY_BUFFER, vb[i]); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, 0, 0); });
     gl.bindBuffer(gl.ARRAY_BUFFER, ib);
     const st = STRIDE * 4, base = first * st;
-    [[3, 4, 0], [4, 4, 16], [5, 3, 32], [6, 3, 44], [7, 3, 56]].forEach(([loc, n, off]) => { gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, st, base + off); gl.vertexAttribDivisor(loc, 1); });
+    INST_ATTRS.forEach(([loc, n, off]) => { gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, st, base + off); gl.vertexAttribDivisor(loc, 1); });
     gl.bindVertexArray(null);
     return vao;
   }
@@ -24526,7 +24644,7 @@ class Tower {
     for (const v of m.rVaos) gl.deleteVertexArray(v);
     m.rVaos = []; m.rNear = []; m.rFar = [];
     if (!st || !st.count) { gl.bindBuffer(gl.ARRAY_BUFFER, m.ibS); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(STRIDE), gl.STATIC_DRAW); return; }
-    const src = st.data, out = new Float32Array(src.length), rad = m.rad;
+    const src = legacyToInst(st.data), out = new Float32Array(src.length), rad = m.rad;
     // block [a, b) drawn with a mesh of nv vertices: sort into cells of cs nm when the block is heavy enough to be worth culling
     const block = (a, b, cs, nv, vb) => {
       const cnt = b - a, ranges = [];
@@ -24546,7 +24664,7 @@ class Tower {
         let j = i; while (j < cnt && key[idx[j]] === key[idx[i]]) j++;
         const bb = { x0: 1e9, x1: -1e9, y0: 1e9, y1: -1e9, z0: 1e9, z1: -1e9 };
         for (let q = i; q < j; q++) {
-          const o = (a + idx[q]) * STRIDE, r = rad * Math.max(src[o + 8], src[o + 9], src[o + 10]);
+          const o = (a + idx[q]) * STRIDE, r = rad * Math.max(src[o + 5], src[o + 6], src[o + 7]);
           out.set(src.subarray(o, o + STRIDE), (a + q) * STRIDE);
           bb.x0 = Math.min(bb.x0, src[o] - r); bb.x1 = Math.max(bb.x1, src[o] + r);
           bb.y0 = Math.min(bb.y0, src[o + 1] - r); bb.y1 = Math.max(bb.y1, src[o + 1] + r);
@@ -24581,7 +24699,7 @@ class Tower {
     const gl = this.gl;
     for (const rg of ranges) {
       if (rg.cull && !this.rangeVisible(rg, shadowK ? (rg.y1 - rg.y0) * shadowK : 0)) continue;
-      gl.bindVertexArray(rg.vao); gl.drawArraysInstanced(gl.TRIANGLES, 0, rg.n, rg.count);
+      this.bindVao(rg.vao); gl.drawArraysInstanced(gl.TRIANGLES, 0, rg.n, rg.count);
     }
   }
   makeLights() {
@@ -24595,6 +24713,7 @@ class Tower {
   // satellite imagery for the terrain shader on texture units 2-4 (a grey texel when there is no pack)
   loadGeo(geo) {
     const gl = this.gl;
+    this.glReset();
     if (!this.geoTex) this.geoTex = [0, 1, 2].map(() => gl.createTexture());
     const aniso = gl.getExtension('EXT_texture_filter_anisotropic');
     // the tile cache is shared (geoLive.js), so a fresh view of the same ground costs no requests; just stop the old ones
@@ -24642,11 +24761,12 @@ class Tower {
       upload(null); this.geoFor = null; this.geoOk = false; this.pendingGeo = geo;
       geo.acquire().then(() => {
         if (this.pendingGeo !== geo || this.lost) { geo.release(); return; }
-        this.pendingGeo = null; upload(geo.img.map(im => im.el)); gl.bindTexture(gl.TEXTURE_2D, null);
+        this.pendingGeo = null; upload(geo.img.map(im => im.el)); gl.bindTexture(gl.TEXTURE_2D, null); this.glReset();
         this.geoFor = geo; this.geoOk = true; geo.release();
       }, e => { if (this.pendingGeo === geo) this.pendingGeo = null; console.warn('tower: could not rebuild the pack imagery', e); });
     }
     gl.bindTexture(gl.TEXTURE_2D, null);
+    this.glReset();
   }
 
   build(ap) {
@@ -24713,6 +24833,7 @@ class Tower {
     this.pools = new Float32Array(48); S.pools.slice(0, 16).forEach((p, i) => this.pools.set(p, i * 3));
     this.ghosts = []; this.track.clear(); this.lineups.clear();
     this.needAim = true; this.top = { x: 0, y: 0, span: 14 };
+    this.glReset();
   }
 
   // ---------- view presets bar ----------
@@ -24759,7 +24880,16 @@ class Tower {
   }
 
   // ---------- lighting from the sim clock & weather ----------
+  // The sky / fog / sun state only moves with the sim clock and the weather, so it is recomputed every 5 sim seconds (or when the
+  // weather changes), not every frame. The returned object is shared: callers must copy it before modifying it.
   environment(world) {
+    const wx = world.weather, k = Math.floor(world.clock / 5), c = this._env;
+    if (c && c.k === k && c.cloud === wx.cloud && c.vis === wx.vis && c.precip === wx.precip) return c.E;
+    const E = this.computeEnv(world);
+    this._env = { k, cloud: wx.cloud, vis: wx.vis, precip: wx.precip, E };
+    return E;
+  }
+  computeEnv(world) {
     const hr = ((world.clock / 3600) % 24 + 24) % 24;
     const sunEl = Math.sin(((hr - 6) / 12) * Math.PI) * 58 * DEG; // sunrise 06, noon 12 (58°), sunset 18
     const az = ((hr - 12) / 12) * 180 * DEG + Math.PI;               // east in the morning, south at noon, west at dusk
@@ -24839,45 +24969,59 @@ class Tower {
     this.fov += (this.tFov - this.fov) * k;
   }
 
+  _posOfId(id) {
+    const e = this._byId.get(id); if (!e) return null;
+    const g = geomFor(e.a.type, e.a.cls), P = this._pos;
+    P[0] = e.x; P[1] = e.y; P[2] = e.ground ? this.scene.elev + 10 : e.hFt; P[3] = g.span / 1852;
+    return P;
+  }
   // ---------- per-frame traffic ----------
   // Interpolated state of every visible sim aircraft, with ground traffic placed on the scene's holding points and
   // line-up paths. Returns entries {a, x, y, hFt, hdg, pitch, bank, ground}.
   trafficState(f) {
     const world = f.world, S = this.scene, al = f.alpha, simT = world.t;
-    const out = [];
-    const holdQ = {};
+    // pooled: the entries, the output array, the id -> entry map and the hold queues are reused every frame
+    const out = this._traffic, byId = this._byId, seen = this._seen, holdQ = this._holdQ, top = this.preset === 'top';
+    out.length = 0; byId.clear(); seen.clear();
+    for (const k in holdQ) holdQ[k].length = 0;
     for (const a of world.aircraft) if (a.phase === 'HOLDING_POINT' && S.holds[a.depRwy]) (holdQ[a.depRwy] || (holdQ[a.depRwy] = [])).push(a);
-    for (const q of Object.values(holdQ)) q.sort((p, r) => (p.id > r.id ? 1 : p.id < r.id ? -1 : 0));
-    const seen = new Set();
+    for (const k in holdQ) if (holdQ[k].length > 1) holdQ[k].sort(idCmp);
     for (const a of world.aircraft) {
       if (a.phase === 'GONE') continue;
       seen.add(a.id);
       const x = a.px + (a.x - a.px) * al, y = a.py + (a.y - a.py) * al;
-      if (this.preset === 'top' ? Math.hypot(x - this.top.x, y - this.top.y) > this.top.span * 3 + 10 : Math.hypot(x - S.eye[0], y - S.eye[1]) > 45) continue;
-      let hdg = a.phdg + ((((a.hdg - a.phdg) % 360) + 540) % 360 - 180) * al;
-      let e = { a, x, y, hFt: Math.max(S.elev, a.palt + (a.alt - a.palt) * al), hdg, pitch: 0, bank: 0, ground: a.phase !== 'AIR' };
-      const prev = this.track.get(a.id);
-      if (a.phase === 'HOLDING_POINT' && holdQ[a.depRwy]) {
-        const H = S.holds[a.depRwy], i = holdQ[a.depRwy].indexOf(a);
+      if (top ? Math.hypot(x - this.top.x, y - this.top.y) > this.top.span * 3 + 10 : Math.hypot(x - S.eye[0], y - S.eye[1]) > 45) continue;
+      const n = out.length;
+      const e = this._tp[n] || (this._tp[n] = { a: null, x: 0, y: 0, hFt: 0, hdg: 0, pitch: 0, bank: 0, ground: false });
+      e.a = a; e.x = x; e.y = y; e.hFt = Math.max(S.elev, a.palt + (a.alt - a.palt) * al);
+      e.hdg = a.phdg + ((((a.hdg - a.phdg) % 360) + 540) % 360 - 180) * al; e.pitch = 0; e.bank = 0; e.ground = a.phase !== 'AIR';
+      const prev = this.track.get(a.id), q = holdQ[a.depRwy];
+      if (a.phase === 'HOLDING_POINT' && q && q.length) {
+        const H = S.holds[a.depRwy], i = q.indexOf(a);
         const slot = i === 0 ? H.hold : H.queue[Math.min(i - 1, H.queue.length - 1)];
         e.x = slot.x; e.y = slot.y; e.hdg = slot.hdg; e.hFt = S.elev;
       } else if (a.phase === 'LINEUP' && S.holds[a.depRwy]) {
         if (!this.lineups.has(a.id)) this.lineups.set(a.id, prev && prev.phase === 'HOLDING_POINT' ? simT : -1e9);
         const H = S.holds[a.depRwy];
-        const pts = [H.lineup[0], H.lineup[1], [a.x, a.y]];
-        const cum = [0]; for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
-        const s = Math.min(cum[2], (simT - this.lineups.get(a.id)) * 15 / 3600);
-        const i = s <= cum[1] ? 0 : 1, q = (s - cum[i]) / Math.max(1e-9, cum[i + 1] - cum[i]);
-        e.x = lerp(pts[i][0], pts[i + 1][0], q); e.y = lerp(pts[i][1], pts[i + 1][1], q);
-        e.hdg = s >= cum[2] - 1e-6 ? H.rwHdg : Math.atan2(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1]) / DEG;
+        // path: lineup[0] -> lineup[1] -> the aircraft's own position; c1 / c2 are the cumulative lengths at points 1 and 2
+        const p0 = H.lineup[0], p1 = H.lineup[1];
+        const c1 = Math.hypot(p1[0] - p0[0], p1[1] - p0[1]), c2 = c1 + Math.hypot(a.x - p1[0], a.y - p1[1]);
+        const s = Math.min(c2, (simT - this.lineups.get(a.id)) * 15 / 3600);
+        const second = s > c1;
+        const ax = second ? p1[0] : p0[0], ay = second ? p1[1] : p0[1], bx = second ? a.x : p1[0], by = second ? a.y : p1[1];
+        const ci = second ? c1 : 0, cn = second ? c2 : c1, qq = (s - ci) / Math.max(1e-9, cn - ci);
+        e.x = lerp(ax, bx, qq); e.y = lerp(ay, by, qq);
+        e.hdg = s >= c2 - 1e-6 ? H.rwHdg : Math.atan2(bx - ax, by - ay) / DEG;
         e.hFt = S.elev;
       } else if (a.phase === 'AIR') {
         e.pitch = Math.atan2((a.vs || 0) / 60, Math.max(60, a.gs) * 1.6878) + 2 * DEG;
         e.bank = -Math.atan((a.gs * 0.5144) * ((a.turnRate || 0) * DEG) / 9.81);
       } else e.hFt = S.elev;
       if (a.phase === 'TAKEOFF') e.pitch = a.ias > a.perf.vr - 8 ? 5 * DEG : 0;
-      out.push(e);
-      this.track.set(a.id, { phase: a.phase, x: e.x, y: e.y, hdg: a.hdg, type: a.type, cls: a.cls, callsign: a.callsign, landRwy: a.landRwy || a.app?.end?.runway, t: simT });
+      out.push(e); byId.set(a.id, e);
+      const tr = prev || { phase: 0, x: 0, y: 0, hdg: 0, type: 0, cls: 0, callsign: '', landRwy: null, t: 0 };
+      tr.phase = a.phase; tr.x = e.x; tr.y = e.y; tr.hdg = a.hdg; tr.type = a.type; tr.cls = a.cls; tr.callsign = a.callsign; tr.landRwy = a.landRwy || a.app?.end?.runway; tr.t = simT;
+      if (!prev) this.track.set(a.id, tr);
     }
     // aircraft that vacated the runway become ghost taxi traffic to a free stand
     for (const [id, tr] of this.track) {
@@ -24927,17 +25071,21 @@ class Tower {
     this.ghosts.push({ type: tr.type, cls: tr.cls, callsign: tr.callsign, pts, tAt, t0: simT, stand, endHdg: stand ? stand.hdg : tr.hdg });
   }
   ghostState(simT) {
-    const out = [];
-    this.ghosts = this.ghosts.filter(g => {
+    const out = this._ghostOut, gs = this.ghosts; out.length = 0;
+    let w = 0;
+    for (let n = 0; n < gs.length; n++) {
+      const g = gs[n];
       const el = simT - g.t0, T = g.tAt[g.tAt.length - 1];
-      if (el > T + (g.stand ? 300 : 0)) return false;
+      if (el > T + (g.stand ? 300 : 0)) continue;
       let i = 0; while (i < g.tAt.length - 2 && el > g.tAt[i + 1]) i++;
       const q = clamp((el - g.tAt[i]) / Math.max(1e-6, g.tAt[i + 1] - g.tAt[i]), 0, 1);
       const A = g.pts[i], B = g.pts[i + 1];
       const parked = el >= T;
-      out.push({ ghost: g, x: lerp(A[0], B[0], q), y: lerp(A[1], B[1], q), hdg: parked ? g.endHdg : Math.atan2(B[0] - A[0], B[1] - A[1]) / DEG, parked });
-      return true;
-    });
+      const o = this._gp[out.length] || (this._gp[out.length] = { ghost: null, x: 0, y: 0, hdg: 0, parked: false });
+      o.ghost = g; o.x = lerp(A[0], B[0], q); o.y = lerp(A[1], B[1], q); o.hdg = parked ? g.endHdg : Math.atan2(B[0] - A[0], B[1] - A[1]) / DEG; o.parked = parked;
+      out.push(o); gs[w++] = g;
+    }
+    gs.length = w;
     return out;
   }
 
@@ -24957,61 +25105,100 @@ class Tower {
     const m = this.meshes[mesh] || this.ensureMesh(mesh); if (!m) return;
     if ((m.count + 1) * STRIDE > m.data.length) { const nd = new Float32Array(m.data.length * 2); nd.set(m.data); m.data = nd; }
     const o = m.count * STRIDE, d = m.data;
-    d[o] = x; d[o + 1] = hFt * FT; d[o + 2] = -y; d[o + 3] = yawDeg * DEG;
-    d[o + 4] = pitch; d[o + 5] = bank; d[o + 6] = sel; d[o + 7] = flags;
-    d[o + 8] = sx; d[o + 9] = sy; d[o + 10] = sz;
-    d[o + 11] = tint[0]; d[o + 12] = tint[1]; d[o + 13] = tint[2]; d[o + 14] = body[0]; d[o + 15] = body[1]; d[o + 16] = body[2];
+    d[o] = x; d[o + 1] = hFt * FT; d[o + 2] = -y; d[o + 3] = sel; d[o + 4] = flags;
+    d[o + 5] = sx; d[o + 6] = sy; d[o + 7] = sz;
+    d[o + 8] = tint[0]; d[o + 9] = tint[1]; d[o + 10] = tint[2]; d[o + 11] = body[0]; d[o + 12] = body[1]; d[o + 13] = body[2];
+    instRot(yawDeg * DEG, pitch, bank, d, o + 14);
     m.count++;
   }
+  // dynamic lights are written straight into the Float32Array (no temporary arrays). Lights that cannot reach the screen are
+  // dropped on the CPU: beyond the distance where even the brightest possible light fades below the shader's 0.001 cut-off,
+  // or outside the view frustum by more than the largest point sprite.
   light(x, y, hFt, size, c, a, kind = 0, group = -1, param = 0, cls = 3) {
     if (this.nDyn * 12 + 12 > this.dynLights.length) return;
-    this.dynLights.set([x, hFt * FT, -y, size, c[0], c[1], c[2], a, kind, group, param, cls], this.nDyn * 12);
+    const wy = hFt * FT, eye = this._eye, dx = x - eye[0], dy = wy - eye[1], dz = -y - eye[2];
+    if (dx * dx + dy * dy + dz * dz > this._lightR2) return;
+    const M = this.vp, cw = M[3] * x + M[7] * wy - M[11] * y + M[15];
+    if (cw <= 0) return;
+    const cx = M[0] * x + M[4] * wy - M[8] * y + M[12], cy = M[1] * x + M[5] * wy - M[9] * y + M[13], lim = cw * 1.25;
+    if (cx < -lim || cx > lim || cy < -lim || cy > lim) return;
+    const d = this.dynLights, o = this.nDyn * 12;
+    d[o] = x; d[o + 1] = wy; d[o + 2] = -y; d[o + 3] = size; d[o + 4] = c[0]; d[o + 5] = c[1]; d[o + 6] = c[2]; d[o + 7] = a;
+    d[o + 8] = kind; d[o + 9] = group; d[o + 10] = param; d[o + 11] = cls;
     this.nDyn++;
   }
-  // aircraft body + gear + lights. state: {x, y, hFt, hdg, pitch, bank}; returns span (nm)
+  // an aircraft light at (along, across, up) from the aircraft being drawn (set up in drawAircraft)
+  acLight(along, across, up, size, c, a, kind = 0, param = 0, cls = 2) {
+    const A = this._ac;
+    this.light(A.x + (A.fx * along + A.rx * across) * FT, A.y + (A.fy * along + A.ry * across) * FT, A.h + up, size, c, a, kind, -1, param, cls);
+  }
+  livery(callsign, type) {
+    let h = this.livC.get(callsign);
+    if (!h || h.type !== type) { if (this.livC.size > 400) this.livC.clear(); h = { type, liv: liveryFor(callsign, type) }; this.livC.set(callsign, h); }
+    return h.liv;
+  }
+  // aircraft body + gear + lights. state: {x, y, hFt, hdg, pitch, bank}; returns the pooled {span, hFt} (valid until the next call)
   drawAircraft(type, cls, callsign, st, opt) {
-    const g = geomFor(type, cls), liv = liveryFor(callsign, type), span = g.span / 1852;
+    const g = geomFor(type, cls), liv = this.livery(callsign, type), span = g.span / 1852;
     const z = span * (g.zs || 1);
     const ground = opt.ground, ufo = g.base === 'TRI' || g.base === 'SAUCER';
     let hFt = ground ? this.scene.elev + g.gy * g.span * 3.28084 : st.hFt;
     if (ufo) { opt.gear = false; hFt += Math.sin(opt.t * 1.3 + opt.seed * 6) * (g.base === 'SAUCER' ? 1.5 : 3); }
     const flags = (opt.minPx ? 1 : 0) | (ground ? 2 : 0) | gyFlags(g);
     this.pushInst(g.mesh, st.x, hFt, st.y, st.hdg, st.pitch || 0, st.bank || 0, opt.sel ? 1 : 0, flags, span, span, z, liv[0], liv[1]);
-    if ((opt.gear || g.fixed) && g.gear) this.pushInst(g.gear, st.x, hFt, st.y, st.hdg, st.pitch || 0, st.bank || 0, 0, flags, span, span, z, [1, 1, 1], [1, 1, 1]);
+    if ((opt.gear || g.fixed) && g.gear) this.pushInst(g.gear, st.x, hFt, st.y, st.hdg, st.pitch || 0, st.bank || 0, 0, flags, span, span, z, C_ONE, C_ONE);
+    const R = this._ret; R.span = span; R.hFt = hFt;
     // lights in world space
-    const [fx, fy] = hdgVec(st.hdg), rx = fy, ry = -fx;
+    const hr = st.hdg * DEG, A = this._ac;
+    A.fx = Math.sin(hr); A.fy = Math.cos(hr); A.rx = A.fy; A.ry = -A.fx; A.x = st.x; A.y = st.y; A.h = hFt;
     const tipFt = g.span * 3.28084 * 0.5, lenFt = g.span * 3.28084 * g.len * 0.5;
-    const P = (along, across, up) => [st.x + (fx * along + rx * across) * FT, st.y + (fy * along + ry * across) * FT, hFt + up];
-    const L = (p, size, c, a, kind = 0, param = 0, clsL = 2) => this.light(p[0], p[1], p[2], size, c, a, kind, -1, param, clsL);
-    const t = opt.t, ph = opt.phase;
+    const t = opt.t;
     if (ufo) {
       const sF = g.span * 3.28084;
       if (g.base === 'TRI') {
         // a white light under each corner and a slow orange-red pulse at the centre
-        for (const [al, ac] of [[0.48, 0], [-0.22, 0.4], [-0.22, -0.4]]) L(P(al * sF, ac * sF, -0.045 * sF), 9, [1, 0.97, 0.9], 1.6, 0, 0, 2);
-        L(P(-0.02 * sF, 0, -0.06 * sF), 16, [1, 0.35, 0.12], 1.1 + 0.5 * Math.sin(t * 2.2 + opt.seed * 9), 0, 0, 2);
+        for (let k = 0; k < 3; k++) this.acLight(UFO_TRI[k][0] * sF, UFO_TRI[k][1] * sF, -0.045 * sF, 9, C_UFO_W, 1.6, 0, 0, 2);
+        this.acLight(-0.02 * sF, 0, -0.06 * sF, 16, C_UFO_R, 1.1 + 0.5 * Math.sin(t * 2.2 + opt.seed * 9), 0, 0, 2);
       } else {
         // chasing rim lights and a blue-white glow underneath
         for (let i = 0; i < 8; i++) {
           const a = (i / 8) * Math.PI * 2, on = ((t * 3 + opt.seed * 8 - i) % 8 + 8) % 8 < 2;
-          L(P(Math.cos(a) * 0.5 * sF, Math.sin(a) * 0.5 * sF, 0), on ? 6 : 3, i % 2 ? [0.4, 1, 0.6] : [0.5, 0.7, 1], on ? 1.8 : 0.5, 0, 0, 2);
+          this.acLight(Math.cos(a) * 0.5 * sF, Math.sin(a) * 0.5 * sF, 0, on ? 6 : 3, i % 2 ? C_UFO_G : C_UFO_B, on ? 1.8 : 0.5, 0, 0, 2);
         }
-        L(P(0, 0, -0.12 * sF), 12, [0.65, 0.8, 1], 1.4 + 0.3 * Math.sin(t * 5), 0, 0, 2);
+        this.acLight(0, 0, -0.12 * sF, 12, C_UFO_S, 1.4 + 0.3 * Math.sin(t * 5), 0, 0, 2);
       }
-      return { span, hFt };
+      return R;
     }
-    L(P(0, -tipFt, 0), 3.5, C_RED, 0.9); L(P(0, tipFt, 0), 3.5, C_GRN, 0.9); L(P(-lenFt, 0, 2), 3, C_WHT, 0.7);
+    this.acLight(0, -tipFt, 0, 3.5, C_RED, 0.9); this.acLight(0, tipFt, 0, 3.5, C_GRN, 0.9); this.acLight(-lenFt, 0, 2, 3, C_WHT, 0.7);
     if (!opt.parked) {
       const k = (t * 1.0 + opt.seed) % 1.2;
-      if (k < 0.1) { L(P(0, 0, tipFt * 0.12), 5, C_RED, 1.4, 0, 0, 3); L(P(0, 0, -tipFt * 0.12), 4, C_RED, 1.2, 0, 0, 3); }
+      if (k < 0.1) { this.acLight(0, 0, tipFt * 0.12, 5, C_RED, 1.4, 0, 0, 3); this.acLight(0, 0, -tipFt * 0.12, 4, C_RED, 1.2, 0, 0, 3); }
     }
-    if (opt.strobes && ((t + opt.seed) % 1.0) < 0.06) { L(P(0, -tipFt, 0), 7, C_WHT, 1.8, 0, 0, 3); L(P(0, tipFt, 0), 7, C_WHT, 1.8, 0, 0, 3); }
-    if (opt.landing) { L(P(lenFt * 0.3, -tipFt * 0.2, -2), 14, C_LAND, 1.5, 0, 0, 3); L(P(lenFt * 0.3, tipFt * 0.2, -2), 14, C_LAND, 1.5, 0, 0, 3); }
-    if (opt.taxi) L(P(lenFt, 0, -3), 7, C_LAND, 1.0, 0, 0, 1);
-    return { span, hFt };
+    if (opt.strobes && ((t + opt.seed) % 1.0) < 0.06) { this.acLight(0, -tipFt, 0, 7, C_WHT, 1.8, 0, 0, 3); this.acLight(0, tipFt, 0, 7, C_WHT, 1.8, 0, 0, 3); }
+    if (opt.landing) { this.acLight(lenFt * 0.3, -tipFt * 0.2, -2, 14, C_LAND, 1.5, 0, 0, 3); this.acLight(lenFt * 0.3, tipFt * 0.2, -2, 14, C_LAND, 1.5, 0, 0, 3); }
+    if (opt.taxi) this.acLight(lenFt, 0, -3, 7, C_LAND, 1.0, 0, 0, 1);
+    return R;
   }
 
   // ---------- render ----------
+  // ---------- GL state tracking (P18) ----------
+  // Program, VAO, texture bindings, enables, depth mask and blend func are tracked and redundant calls skipped; uniform values are
+  // cached per program (uniform state lives in the program, so an unchanged value need not be re-sent frame after frame).
+  // Anything that touches that state outside render() (building meshes / the scene, uploading imagery) must call glReset().
+  glReset() { this.gs = { prog: null, vao: undefined, unit: -1, tex: {}, caps: {}, mask: -1, blend: -1, poly: '' }; }
+  use(p) { if (this.gs.prog !== p) { this.gl.useProgram(p.p); this.gs.prog = p; } }
+  bindVao(v) { if (this.gs.vao !== v) { this.gl.bindVertexArray(v); this.gs.vao = v; } }
+  cap(c, on) { const k = this.gs.caps; if (k[c] !== on) { if (on) this.gl.enable(c); else this.gl.disable(c); k[c] = on; } }
+  depthMask(on) { if (this.gs.mask !== on) { this.gl.depthMask(on); this.gs.mask = on; } }
+  blendFunc(s, d) { const k = s * 65536 + d; if (this.gs.blend !== k) { this.gl.blendFunc(s, d); this.gs.blend = k; } }
+  polyOffset(f, u) { const k = f + ',' + u; if (this.gs.poly !== k) { this.gl.polygonOffset(f, u); this.gs.poly = k; } }
+  bindTex(unit, target, tex) {
+    const gs = this.gs, key = target * 32 + unit;
+    if (gs.tex[key] === tex) return;
+    if (gs.unit !== unit) { this.gl.activeTexture(this.gl.TEXTURE0 + unit); gs.unit = unit; }
+    this.gl.bindTexture(target, tex); gs.tex[key] = tex;
+  }
+
   render(f, ctx2d) {
     if (this.lost) return;
     const { world } = f, gl = this.gl, ap = world.ap;
@@ -25022,38 +25209,37 @@ class Tower {
     if (world.t < this.lastSimT - 1) { this.ghosts = []; this.track.clear(); this.lineups.clear(); }
     this.lastSimT = world.t;
     const simT = world.t, t = now;
-    const E = this.environment(world);
+    let E = this.environment(world);
     const elevNm = S.elev * FT;
 
     // traffic first (the follow camera needs positions)
     const traffic = this.trafficState(f);
     const ghosts = this.ghostState(simT);
-    const posOf = id => {
-      const e = traffic.find(q => q.a.id === id); if (!e) return null;
-      const g = geomFor(e.a.type, e.a.cls);
-      return [e.x, e.y, e.ground ? S.elev + 10 : e.hFt, g.span / 1852];
-    };
+    const posOf = this.posOf;
     if (this.preset === 'follow') { if (f.selectedId != null) this.followId = f.selectedId; if (this.followId == null || !posOf(this.followId)) { this.preset = 'arr'; this.needAim = true; this.syncBar(); } }
     this.updateCamera(world, dt, posOf);
 
     const W = this.canvas.width, H = this.canvas.height;
     const top = this.preset === 'top';
-    let eye = [S.eye[0], S.eye[2] * FT, -S.eye[1]];
+    const eye = this._eye; eye[0] = S.eye[0]; eye[1] = S.eye[2] * FT; eye[2] = -S.eye[1];
     let dir = [Math.sin(this.yaw) * Math.cos(this.pitch), Math.sin(this.pitch), -Math.cos(this.yaw) * Math.cos(this.pitch)];
-    let up = [0, 1, 0], fov = this.fov, near = 0.025, far = 160;
+    let up = UP_Y, fov = this.fov, near = 0.025, far = 160;
     if (top) {  // a long lens from high overhead, north up: flat enough that screen <-> ground is linear
       fov = TOP_FOV; const hgt = this.top.span / Math.tan(fov / 2);
-      eye = [this.top.x, S.elev * FT + hgt, -this.top.y]; dir = [0, -1, 0]; up = [0, 0, -1];
+      eye[0] = this.top.x; eye[1] = S.elev * FT + hgt; eye[2] = -this.top.y; dir = [0, -1, 0]; up = UP_NZ;
       near = hgt * 0.4; far = hgt * 1.6 + 5;
+      E = Object.assign({}, E);   // environment() is cached: never modify the shared object
       E.fog = Math.min(E.fog, 0.1 / hgt); E.haze = 0; E.cover = 0; E.rain = 0;
     }
     const proj = perspective(fov, W / H, near, far);
     const view = lookAt(eye, [eye[0] + dir[0], eye[1] + dir[1], eye[2] + dir[2]], up);
     const vp = mul(proj, view);
     this.vp = vp;
-    const inv = invert(mul(proj, lookAt([0, 0, 0], dir, up)));
+    const inv = invert(mul(proj, lookAt(ORIGIN, dir, up)));
     const pxPerRad = (H / 2) / Math.tan(fov / 2);   // device px per unit tangent
     const minPx = 2 * Math.tan(fov / 2) / H * (top ? 30 : 7) * this.dpr;
+    // a dynamic light fades out completely (the shader drops it below 0.001) beyond this distance, whatever its brightness (<= 1.8 x 1.6)
+    this._lightR2 = (Math.log(3 / 0.001) / (E.fog * 0.55)) ** 2;
 
     // ----- dynamic instances and lights -----
     for (const m of this.meshList) { m.count = 0; m.ground = 0; }
@@ -25062,104 +25248,115 @@ class Tower {
     const arrEnd = world.runwayConfig.arr, depEnd = world.runwayConfig.dep;
     let stopOff = 0;
     // ground aircraft first so shadows can use the leading instances
-    const order = traffic.slice().sort((p, q) => (q.ground ? 1 : 0) - (p.ground ? 1 : 0));
-    const seedOf = id => ((typeof id === 'number' ? id : String(id).length) * 0.37) % 1;
+    const order = this._order; order.length = 0;
+    for (const e of traffic) if (e.ground) order.push(e);
+    for (const e of traffic) if (!e.ground) order.push(e);
+    const opt = this._opt, sp = this._sp;
+    let nScr = 0;
     for (const e of order) {
       const a = e.a, ph = a.phase;
       if ((ph === 'LINEUP' || ph === 'TAKEOFF') && a.depRwy != null && S.endIndex[a.depRwy] != null) stopOff |= 1 << S.endIndex[a.depRwy];
       const lowApp = ph === 'AIR' && e.hFt < S.elev + 8000 && (a.app || (a.kind === 'ARR' && (a.vs || 0) < 0) || (a.kind === 'DEP' && e.hFt < S.elev + 10000));
       const gearDown = e.ground || (ph === 'AIR' && e.hFt < S.elev + 1600 && (a.app || (a.kind === 'DEP' && e.hFt < S.elev + 600)));
-      const r = this.drawAircraft(a.type, a.cls, a.callsign, e, {
-        ground: e.ground, gear: gearDown, minPx: true, sel: f.selectedId === a.id, t, seed: seedOf(a.id), phase: ph,
-        strobes: ph === 'AIR' || ph === 'TAKEOFF' || ph === 'LINEUP' || ph === 'ROLLOUT', landing: lowApp || ph === 'TAKEOFF' || ph === 'ROLLOUT' || ph === 'LINEUP',
-        taxi: ph === 'HOLDING_POINT', parked: false,
-      });
+      opt.ground = e.ground; opt.gear = gearDown; opt.minPx = true; opt.sel = f.selectedId === a.id; opt.t = t; opt.seed = seedOf(a.id); opt.phase = ph;
+      opt.strobes = ph === 'AIR' || ph === 'TAKEOFF' || ph === 'LINEUP' || ph === 'ROLLOUT';
+      opt.landing = lowApp || ph === 'TAKEOFF' || ph === 'ROLLOUT' || ph === 'LINEUP';
+      opt.taxi = ph === 'HOLDING_POINT'; opt.parked = false;
+      const r = this.drawAircraft(a.type, a.cls, a.callsign, e, opt);
       if (e.ground) this.markGround(geomFor(a.type, a.cls));
-      const sp = project(vp, e.x, r.hFt * FT + r.span * 0.3, -e.y);
-      if (sp && Math.abs(sp[0]) < 1.1 && Math.abs(sp[1]) < 1.1) this.screen.set(a.id, [(sp[0] * 0.5 + 0.5) * this.w, (0.5 - sp[1] * 0.5) * this.h, sp[2], e]);
+      if (project(sp, vp, e.x, r.hFt * FT + r.span * 0.3, -e.y) && Math.abs(sp[0]) < 1.1 && Math.abs(sp[1]) < 1.1) {
+        const s = this._scr[nScr] || (this._scr[nScr] = [0, 0, 0, null]); nScr++;
+        s[0] = (sp[0] * 0.5 + 0.5) * this.w; s[1] = (0.5 - sp[1] * 0.5) * this.h; s[2] = sp[2]; s[3] = e;
+        this.screen.set(a.id, s);
+      }
     }
     for (const g of ghosts) {
       const G = g.ghost;
-      this.drawAircraft(G.type, G.cls, G.callsign, { x: g.x, y: g.y, hdg: g.hdg }, { ground: true, gear: true, minPx: false, sel: false, t, seed: 0.5, taxi: !g.parked, parked: g.parked });
+      opt.ground = true; opt.gear = true; opt.minPx = false; opt.sel = false; opt.t = t; opt.seed = 0.5; opt.phase = undefined;
+      opt.strobes = false; opt.landing = false; opt.taxi = !g.parked; opt.parked = g.parked;
+      this.drawAircraft(G.type, G.cls, G.callsign, g, opt);
       this.markGround(geomFor(G.type, G.cls));
     }
     // windsocks, radar antenna, cars and apron vehicles
     const wx = world.weather;
     for (const [x, y] of S.windsocks) {
-      this.pushInst('POLE', x, S.elev, y, 0, 0, 0, 0, 0, 0.6 * FT, 22 * FT, 0.6 * FT, [1, 1, 1], [1, 1, 1]);
+      this.pushInst('POLE', x, S.elev, y, 0, 0, 0, 0, 0, 0.6 * FT, 22 * FT, 0.6 * FT, C_ONE, C_ONE);
       const droop = (1 - Math.min((wx.spd || 0) / 15, 1)) * 60 * DEG;
-      this.pushInst('WSOCK', x, S.elev, y, (wx.dir || 0) + 180, -droop, 0, 0, 0, 22 * FT, 22 * FT, 22 * FT * (0.35 + 0.65 * Math.min((wx.spd || 0) / 15, 1)), [1, 1, 1], [1, 1, 1]);
-      this.light(x, y, S.elev + 24, 4, [1, 0.95, 0.85], 0.8, 0, -1, 0, 1);
+      this.pushInst('WSOCK', x, S.elev, y, (wx.dir || 0) + 180, -droop, 0, 0, 0, 22 * FT, 22 * FT, 22 * FT * (0.35 + 0.65 * Math.min((wx.spd || 0) / 15, 1)), C_ONE, C_ONE);
+      this.light(x, y, S.elev + 24, 4, C_SOCK, 0.8, 0, -1, 0, 1);
     }
-    if (S.radar) this.pushInst('RADAR', S.radar[0], S.radar[2], S.radar[1], (simT * 90) % 360, 0, 0, 0, 0, 34 * FT, 10 * FT, 34 * FT, [1, 1, 1], [1, 1, 1]);
-    const along = (P, cum, len, d) => {
-      d = ((d % len) + len) % len;
-      let i = 0; while (i < cum.length - 2 && d > cum[i + 1]) i++;
-      const q = (d - cum[i]) / Math.max(1e-9, cum[i + 1] - cum[i]);
-      return [lerp(P[i][0], P[i + 1][0], q), lerp(P[i][1], P[i + 1][1], q), lerp(P[i][2], P[i + 1][2], q), Math.atan2(P[i + 1][0] - P[i][0], P[i + 1][1] - P[i][1]) / DEG];
-    };
+    if (S.radar) this.pushInst('RADAR', S.radar[0], S.radar[2], S.radar[1], (simT * 90) % 360, 0, 0, 0, 0, 34 * FT, 10 * FT, 34 * FT, C_ONE, C_ONE);
+    const AL = this._al;
     for (const c of S.cars) {
       const path = S.carPaths[c.path]; if (!path || path.len <= 0) continue;
-      let [x, y, h, hd] = along(path.P, path.cum, path.len, c.off * path.len + c.dir * c.spd / 3600 * simT);
+      alongPath(AL, path.P, path.cum, path.len, c.off * path.len + c.dir * c.spd / 3600 * simT);
+      let x = AL[0], y = AL[1]; const h = AL[2]; let hd = AL[3];
       if (c.dir < 0) hd += 180;
-      const [fx, fy] = hdgVec(hd); x += fy * 9 * FT; y -= fx * 9 * FT;   // keep right
+      const hr = hd * DEG, fx = Math.sin(hr), fy = Math.cos(hr); x += fy * 9 * FT; y -= fx * 9 * FT;   // keep right
       this.pushInst('VEH', x, h - 1, y, hd, 0, 0, 0, 0, 6 * FT, 4.8 * FT, 15 * FT, c.col, c.col);
-      for (const s of [-2.2, 2.2]) {
-        this.light(x + (fx * 8 + fy * s) * FT, y + (fy * 8 - fx * s) * FT, h + 2, 2.5, [1, 0.95, 0.8], 1.0, 0, -1, 0, 1);
+      for (let k = 0; k < 2; k++) {
+        const s = k ? 2.2 : -2.2;
+        this.light(x + (fx * 8 + fy * s) * FT, y + (fy * 8 - fx * s) * FT, h + 2, 2.5, C_HEAD, 1.0, 0, -1, 0, 1);
         this.light(x + (-fx * 8 + fy * s) * FT, y + (-fy * 8 - fx * s) * FT, h + 2.5, 2, C_RED, 0.8, 0, -1, 0, 1);
       }
     }
     {
-      const P = S.vehLoop.map(([x, y]) => [x, y, S.elev]);
-      const cum = [0]; for (let i = 1; i < P.length; i++) cum.push(cum[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]));
-      const len = cum[cum.length - 1];
-      S.vehicles.forEach((v, i) => {
-        const [x, y, h, hd] = along(P, cum, len, v.off * len + v.spd / 3600 * simT);
-        this.pushInst('VEH', x, h, y, hd, 0, 0, 0, 0, 7 * FT, 7 * FT, 18 * FT, v.col, v.col);
-        this.light(x, y, h + 8, 3.5, C_AMB, 1.3, 2, -1, i * 0.37, 2);
-      });
+      // the apron-vehicle loop never changes once the scene is built: its points and cumulative lengths are cached on the scene
+      let V = S.vehCache;
+      if (!V) {
+        const P = S.vehLoop.map(([x, y]) => [x, y, S.elev]);
+        const cum = [0]; for (let i = 1; i < P.length; i++) cum.push(cum[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]));
+        V = S.vehCache = { P, cum, len: cum[cum.length - 1] };
+      }
+      for (let i = 0; i < S.vehicles.length; i++) {
+        const v = S.vehicles[i];
+        alongPath(AL, V.P, V.cum, V.len, v.off * V.len + v.spd / 3600 * simT);
+        this.pushInst('VEH', AL[0], AL[2], AL[1], AL[3], 0, 0, 0, 0, 7 * FT, 7 * FT, 18 * FT, v.col, v.col);
+        this.light(AL[0], AL[1], AL[2] + 8, 3.5, C_AMB, 1.3, 2, -1, i * 0.37, 2);
+      }
     }
     // PAPI (seen from the cab) for the active ends
-    for (const [id, boxes] of Object.entries(S.papi)) {
+    const papi = S.papiList || (S.papiList = Object.entries(S.papi));
+    for (const [id, boxes] of papi) {
       const end = ap.ends[id]; if (!end) continue;
       const gi = S.endIndex[id];
       const dd = Math.hypot(S.eye[0] - end.thrX, S.eye[1] - end.thrY) || 1e-6;
       const ang = Math.atan2((S.eye[2] - S.elev) * FT, dd) / DEG;
-      boxes.forEach((b, i) => this.light(b[0], b[1], b[2], 5, ang >= [3.5, 3.17, 2.83, 2.5][i] ? C_WHT : C_RED, 0.9, 0, gi, 0, 3));
+      for (let i = 0; i < boxes.length; i++) { const b = boxes[i]; this.light(b[0], b[1], b[2], 5, ang >= PAPI_ANG[i] ? C_WHT : C_RED, 0.9, 0, gi, 0, 3); }
     }
     let active = 0;
-    for (const id of [arrEnd, depEnd]) if (S.endIndex[id] != null) active |= 1 << S.endIndex[id];
+    if (S.endIndex[arrEnd] != null) active |= 1 << S.endIndex[arrEnd];
+    if (S.endIndex[depEnd] != null) active |= 1 << S.endIndex[depEnd];
 
     // ----- draw -----
     gl.viewport(0, 0, W, H);
     gl.clearColor(E.fogCol[0], E.fogCol[1], E.fogCol[2], 1); gl.clearStencil(0);
-    gl.depthMask(true); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT | gl.STENCIL_BUFFER_BIT);
+    this.depthMask(true); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT | gl.STENCIL_BUFFER_BIT);
     const cloudY = elevNm + E.cloudBase * FT;
     const common = (p) => {
-      const u = p.u;
-      gl.uniformMatrix4fv(u.uVP, false, vp); gl.uniform3fv(u.uEye, eye); gl.uniform3fv(u.uFogCol, E.fogCol); gl.uniform1f(u.uFog, E.fog);
-      gl.uniform3fv(u.uAmb, E.amb); gl.uniform3fv(u.uSunCol, E.sunCol); gl.uniform3fv(u.uSunDir, E.sunDir); gl.uniform3fv(u.uHor, E.hor); gl.uniform3fv(u.uZen, E.zen);
-      gl.uniform1f(u.uNight, E.night); gl.uniform1f(u.uWet, E.wet); gl.uniform1f(u.uTime, simT); gl.uniform1f(u.uCover, E.cloudBase < 12000 ? E.cover : 0); gl.uniform1f(u.uCloudY, cloudY);
-      if (u.uPools) { gl.uniform3fv(u.uPools, this.pools); gl.uniform1i(u.uNPools, Math.min(16, S.pools.length)); }
+      uM4(gl, p, 'uVP', vp); uV(gl, p, 'uEye', eye, 3); uV(gl, p, 'uFogCol', E.fogCol, 3); uF(gl, p, 'uFog', E.fog);
+      uV(gl, p, 'uAmb', E.amb, 3); uV(gl, p, 'uSunCol', E.sunCol, 3); uV(gl, p, 'uSunDir', E.sunDir, 3); uV(gl, p, 'uHor', E.hor, 3); uV(gl, p, 'uZen', E.zen, 3);
+      uF(gl, p, 'uNight', E.night); uF(gl, p, 'uWet', E.wet); uF(gl, p, 'uTime', simT); uF(gl, p, 'uCover', E.cloudBase < 12000 ? E.cover : 0); uF(gl, p, 'uCloudY', cloudY);
+      if (p.u.uPools) { uRef(gl, p, 'uPools', this.pools, 3); uI(gl, p, 'uNPools', Math.min(16, S.pools.length)); }
     };
     // sky
-    gl.disable(gl.DEPTH_TEST); gl.disable(gl.BLEND); gl.disable(gl.STENCIL_TEST); gl.disable(gl.CULL_FACE);
-    let p = this.p.sky; gl.useProgram(p.p);
-    gl.uniformMatrix4fv(p.u.uInvVP, false, inv); gl.uniform3fv(p.u.uZen, E.zen); gl.uniform3fv(p.u.uHor, E.hor); gl.uniform3fv(p.u.uFogCol, E.fogCol);
-    gl.uniform3fv(p.u.uSunDir, E.sunDir); gl.uniform3fv(p.u.uSunCol, E.sunCol); gl.uniform1f(p.u.uStars, E.stars); gl.uniform1f(p.u.uTime, t);
-    gl.uniform1f(p.u.uCloud, E.cover); gl.uniform1f(p.u.uHaze, E.haze);
-    gl.bindVertexArray(this.quad); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    this.cap(gl.DEPTH_TEST, false); this.cap(gl.BLEND, false); this.cap(gl.STENCIL_TEST, false); this.cap(gl.CULL_FACE, false);
+    let p = this.p.sky; this.use(p);
+    uM4(gl, p, 'uInvVP', inv); uV(gl, p, 'uZen', E.zen, 3); uV(gl, p, 'uHor', E.hor, 3); uV(gl, p, 'uFogCol', E.fogCol, 3);
+    uV(gl, p, 'uSunDir', E.sunDir, 3); uV(gl, p, 'uSunCol', E.sunCol, 3); uF(gl, p, 'uStars', E.stars); uF(gl, p, 'uTime', t);
+    uF(gl, p, 'uCloud', E.cover); uF(gl, p, 'uHaze', E.haze);
+    this.bindVao(this.quad); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     // terrain
-    gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL);
-    p = this.p.terrain; gl.useProgram(p.p); common(p);
-    gl.uniform1f(p.u.uFieldRot, S.fieldRot); gl.uniform1f(p.u.uGridRot, S.gridRot); gl.uniform1f(p.u.uDesert, S.desert ? 1 : 0);
-    gl.uniform4fv(p.u.uRwy, this.strips); gl.uniform2fv(p.u.uRwyD, this.stripD); gl.uniform1i(p.u.uNRwy, this.nStrips);
+    this.cap(gl.DEPTH_TEST, true); gl.depthFunc(gl.LEQUAL);
+    p = this.p.terrain; this.use(p); common(p);
+    uF(gl, p, 'uFieldRot', S.fieldRot); uF(gl, p, 'uGridRot', S.gridRot); uF(gl, p, 'uDesert', S.desert ? 1 : 0);
+    uRef(gl, p, 'uRwy', this.strips, 4); uRef(gl, p, 'uRwyD', this.stripD, 2); uI(gl, p, 'uNRwy', this.nStrips);
     // streamed aerial tiles for what is in view (the whole frame from above, the airfield's surroundings otherwise)
     let lr = null;
     if (this.live && f.settings.liveImagery !== false && navigator.onLine !== false && !document.hidden) {
       if (top) this.live.view(this.top.x, this.top.y, this.top.span * Math.max(1, W / H) * 1.04); else this.live.view(0, 0, 3.2);
       if (this.live.take()) {
-        gl.bindTexture(gl.TEXTURE_2D, this.liveTex); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+        this.bindTex(0, gl.TEXTURE_2D, this.liveTex); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
         try {
           gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, this.live.canvas); gl.generateMipmap(gl.TEXTURE_2D);
           gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
@@ -25173,7 +25370,7 @@ class Tower {
     if (lr && !top && this.near) {
       this.near.view(S.eye[0], S.eye[1], 0.6);
       if (this.near.take()) {
-        gl.bindTexture(gl.TEXTURE_2D, this.nearTex); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+        this.bindTex(0, gl.TEXTURE_2D, this.nearTex); gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
         try {
           gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, this.near.canvas); gl.generateMipmap(gl.TEXTURE_2D);
           gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
@@ -25182,28 +25379,27 @@ class Tower {
       }
       if (this.nearOn) nr = this.nearR;
     }
-    gl.uniform4f(p.u.uNear, nr ? nr.x : 0, nr ? nr.y : 0, nr ? nr.half : 1, nr ? 1 : 0);
-    gl.activeTexture(gl.TEXTURE6); gl.bindTexture(gl.TEXTURE_2D, this.nearTex); gl.uniform1i(p.u.uG4, 6);
+    uV4(gl, p, 'uNear', nr ? nr.x : 0, nr ? nr.y : 0, nr ? nr.half : 1, nr ? 1 : 0);
+    this.bindTex(6, gl.TEXTURE_2D, this.nearTex); uI(gl, p, 'uG4', 6);
     this.liveShown = !!lr;
-    gl.uniform4f(p.u.uLive, lr ? lr.x : 0, lr ? lr.y : 0, lr ? lr.half : 1, lr ? 1 : 0);
-    gl.activeTexture(gl.TEXTURE5); gl.bindTexture(gl.TEXTURE_2D, this.liveTex); gl.uniform1i(p.u.uG3, 5);
-    gl.uniform1f(p.u.uGeo, S.geo && this.geoOk ? 1 : 0);
-    for (let i = 0; i < 3; i++) { gl.activeTexture(gl.TEXTURE2 + i); gl.bindTexture(gl.TEXTURE_2D, this.geoTex[i]); gl.uniform1i(p.u['uG' + i], 2 + i); }
-    gl.activeTexture(gl.TEXTURE0);
-    gl.bindVertexArray(this.terrainVao); gl.drawElements(gl.TRIANGLES, this.terrainN, gl.UNSIGNED_INT, 0);
+    uV4(gl, p, 'uLive', lr ? lr.x : 0, lr ? lr.y : 0, lr ? lr.half : 1, lr ? 1 : 0);
+    this.bindTex(5, gl.TEXTURE_2D, this.liveTex); uI(gl, p, 'uG3', 5);
+    uF(gl, p, 'uGeo', S.geo && this.geoOk ? 1 : 0);
+    for (let i = 0; i < 3; i++) { this.bindTex(2 + i, gl.TEXTURE_2D, this.geoTex[i]); uI(gl, p, UG[i], 2 + i); }
+    this.bindVao(this.terrainVao); gl.drawElements(gl.TRIANGLES, this.terrainN, gl.UNSIGNED_INT, 0);
     // sea
     if (S.sea) {
-      p = this.p.water; gl.useProgram(p.p); common(p);
-      gl.bindVertexArray(this.quad); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      p = this.p.water; this.use(p); common(p);
+      this.bindVao(this.quad); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     }
     // pavement: painted in layer order on top of the terrain
-    p = this.p.pave; gl.useProgram(p.p); common(p);
-    gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D_ARRAY, this.rwTex); gl.uniform1i(p.u.uRw, 0);
-    gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D_ARRAY, this.rwWear); gl.uniform1i(p.u.uWear, 1); gl.activeTexture(gl.TEXTURE0);
-    gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
-    gl.depthMask(false); gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(-2, -4);
-    gl.bindVertexArray(this.paveVao); gl.drawArrays(gl.TRIANGLES, 0, this.paveN);
-    gl.disable(gl.POLYGON_OFFSET_FILL);
+    p = this.p.pave; this.use(p); common(p);
+    this.bindTex(0, gl.TEXTURE_2D_ARRAY, this.rwTex); uI(gl, p, 'uRw', 0);
+    this.bindTex(1, gl.TEXTURE_2D_ARRAY, this.rwWear); uI(gl, p, 'uWear', 1);
+    this.cap(gl.BLEND, true); this.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+    this.depthMask(false); this.cap(gl.POLYGON_OFFSET_FILL, true); this.polyOffset(-2, -4);
+    this.bindVao(this.paveVao); gl.drawArrays(gl.TRIANGLES, 0, this.paveN);
+    this.cap(gl.POLYGON_OFFSET_FILL, false);
     // upload dynamic instances
     for (const m of this.meshList) if (m.count) {
       gl.bindBuffer(gl.ARRAY_BUFFER, m.ibD);
@@ -25213,60 +25409,61 @@ class Tower {
     // planar shadows (near props and ground aircraft), stencilled so overlaps don't double up
     const sunEl = Math.asin(clamp(E.sunDir[1], -1, 1)) / DEG;
     if (sunEl > 8) {
-      p = this.p.shadow; gl.useProgram(p.p);
-      gl.uniformMatrix4fv(p.u.uVP, false, vp); gl.uniform3fv(p.u.uEye, eye); gl.uniform1f(p.u.uMinPx, minPx);
-      gl.uniform3fv(p.u.uShadowDir, E.sunDir); gl.uniform1f(p.u.uShadow, 1);
-      gl.uniform1f(p.u.uShadowA, 0.38 * E.day * (1 - clamp((E.cover - 0.5) * 2, 0, 0.8)));
-      gl.enable(gl.STENCIL_TEST); gl.stencilFunc(gl.EQUAL, 0, 0xff); gl.stencilOp(gl.KEEP, gl.KEEP, gl.INCR);
-      gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(-3, -6);
+      p = this.p.shadow; this.use(p);
+      uM4(gl, p, 'uVP', vp); uV(gl, p, 'uEye', eye, 3); uF(gl, p, 'uMinPx', minPx);
+      uV(gl, p, 'uShadowDir', E.sunDir, 3); uF(gl, p, 'uShadow', 1);
+      uF(gl, p, 'uShadowA', 0.38 * E.day * (1 - clamp((E.cover - 0.5) * 2, 0, 0.8)));
+      this.cap(gl.STENCIL_TEST, true); gl.stencilFunc(gl.EQUAL, 0, 0xff); gl.stencilOp(gl.KEEP, gl.KEEP, gl.INCR);
+      this.cap(gl.POLYGON_OFFSET_FILL, true); this.polyOffset(-3, -6);
       const shK = 1 / Math.max(E.sunDir[1], 0.1);   // a shadow reaches up to height / sin(sun elevation) from its caster
       for (const m of this.meshList) {
         if (m.noShadow) continue;
         if (m.nearS) this.drawRanges(m.rNear, shK);
-        if (m.ground) { gl.bindVertexArray(m.vaoD); gl.drawArraysInstanced(gl.TRIANGLES, 0, m.n, m.ground); }
+        if (m.ground) { this.bindVao(m.vaoD); gl.drawArraysInstanced(gl.TRIANGLES, 0, m.n, m.ground); }
       }
-      gl.disable(gl.POLYGON_OFFSET_FILL); gl.disable(gl.STENCIL_TEST);
+      this.cap(gl.POLYGON_OFFSET_FILL, false); this.cap(gl.STENCIL_TEST, false);
     }
-    gl.disable(gl.BLEND); gl.depthMask(true);
+    this.cap(gl.BLEND, false); this.depthMask(true);
     // meshes
-    p = this.p.mesh; gl.useProgram(p.p); common(p);
-    gl.uniform1f(p.u.uMinPx, minPx); gl.uniform1f(p.u.uShadow, 0); gl.uniform3fv(p.u.uShadowDir, E.sunDir);
+    p = this.p.mesh; this.use(p); common(p);
+    uF(gl, p, 'uMinPx', minPx); uF(gl, p, 'uShadow', 0); uV(gl, p, 'uShadowDir', E.sunDir, 3);
     for (const m of this.meshList) {
       if (m.nS) { this.drawRanges(m.rNear, 0); this.drawRanges(m.rFar, 0); }
-      if (m.count) { gl.bindVertexArray(m.vaoD); gl.drawArraysInstanced(gl.TRIANGLES, 0, m.n, m.count); }
+      if (m.count) { this.bindVao(m.vaoD); gl.drawArraysInstanced(gl.TRIANGLES, 0, m.n, m.count); }
     }
     // cloud deck
     if (E.cover > 0.05 && E.cloudBase < 12000) {
-      p = this.p.cloud; gl.useProgram(p.p); common(p);
-      gl.uniform1f(p.u.uY, cloudY); gl.uniform3fv(p.u.uCloudCol, E.cloudCol);
-      gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false);
-      gl.bindVertexArray(this.quad); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-      gl.depthMask(true);
+      p = this.p.cloud; this.use(p); common(p);
+      uF(gl, p, 'uY', cloudY); uV(gl, p, 'uCloudCol', E.cloudCol, 3);
+      this.cap(gl.BLEND, true); this.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); this.depthMask(false);
+      this.bindVao(this.quad); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      this.depthMask(true);
     }
     // lights: additive, depth-tested, no depth write
-    gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE); gl.depthMask(false);
-    p = this.p.light; gl.useProgram(p.p);
-    gl.uniformMatrix4fv(p.u.uVP, false, vp); gl.uniform3fv(p.u.uEye, eye); gl.uniform1f(p.u.uFog, E.fog);
-    gl.uniform1f(p.u.uPx, pxPerRad / this.dpr); gl.uniform1f(p.u.uDpr, this.dpr); gl.uniform1f(p.u.uNight, E.night); gl.uniform1f(p.u.uRwyK, E.rwyK); gl.uniform1f(p.u.uT, t);
-    gl.uniform1i(p.u.uActive, active); gl.uniform1i(p.u.uStopOff, stopOff);
-    gl.bindVertexArray(this.lightS.vao); gl.drawArrays(gl.POINTS, 0, this.lightS.n);
+    this.cap(gl.BLEND, true); this.blendFunc(gl.ONE, gl.ONE); this.depthMask(false);
+    p = this.p.light; this.use(p);
+    uM4(gl, p, 'uVP', vp); uV(gl, p, 'uEye', eye, 3); uF(gl, p, 'uFog', E.fog);
+    uF(gl, p, 'uPx', pxPerRad / this.dpr); uF(gl, p, 'uDpr', this.dpr); uF(gl, p, 'uNight', E.night); uF(gl, p, 'uRwyK', E.rwyK); uF(gl, p, 'uT', t);
+    uI(gl, p, 'uActive', active); uI(gl, p, 'uStopOff', stopOff);
+    this.bindVao(this.lightS.vao); gl.drawArrays(gl.POINTS, 0, this.lightS.n);
     if (this.nDyn) {
-      gl.bindVertexArray(this.lightD.vao); gl.bindBuffer(gl.ARRAY_BUFFER, this.lightD.buf); gl.bufferSubData(gl.ARRAY_BUFFER, 0, this.dynLights, 0, this.nDyn * 12);
+      this.bindVao(this.lightD.vao); gl.bindBuffer(gl.ARRAY_BUFFER, this.lightD.buf); gl.bufferSubData(gl.ARRAY_BUFFER, 0, this.dynLights, 0, this.nDyn * 12);
       gl.drawArrays(gl.POINTS, 0, this.nDyn);
     }
-    gl.depthMask(true);
+    this.depthMask(true);
     // rain + lightning
     if (E.rain > 0 || E.ts) {
       if (E.ts && !this.flashT && Math.random() < 0.002) this.flashT = t;
       let flash = 0;
       if (this.flashT) { const d = t - this.flashT; flash = d < 0.08 ? 0.5 : d < 0.16 ? 0 : d < 0.24 ? 0.3 : 0; if (d > 0.3) this.flashT = 0; }
-      gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
-      p = this.p.rain; gl.useProgram(p.p);
-      gl.uniform1f(p.u.uTime, t); gl.uniform1f(p.u.uRain, E.rain); gl.uniform1f(p.u.uFlash, flash); gl.uniform2f(p.u.uRes, this.w, this.h);
-      gl.uniform3fv(p.u.uTint, E.day > 0.5 ? [0.75, 0.78, 0.82] : [0.35, 0.38, 0.45]);
-      gl.bindVertexArray(this.quad); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      this.cap(gl.DEPTH_TEST, false); this.cap(gl.BLEND, true); this.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+      p = this.p.rain; this.use(p);
+      uF(gl, p, 'uTime', t); uF(gl, p, 'uRain', E.rain); uF(gl, p, 'uFlash', flash); const rs = this._res; rs[0] = this.w; rs[1] = this.h; uV(gl, p, 'uRes', rs, 2);
+      uV(gl, p, 'uTint', E.day > 0.5 ? TINT_DAY : TINT_NIGHT, 3);
+      this.bindVao(this.quad); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     }
-    gl.disable(gl.BLEND); gl.bindVertexArray(null);
+    this.cap(gl.BLEND, false); this.bindVao(null);
+    if (this.gs.unit !== 0) { gl.activeTexture(gl.TEXTURE0); this.gs.unit = 0; }
 
     if (ctx2d) { if (top) this.drawTop(f, ctx2d); else if (this.showFrame) this.drawFrame(ctx2d, E); this.drawLabels(f, ctx2d, E); }
   }
@@ -25287,8 +25484,13 @@ class Tower {
     }
     const sill = scrY(-30 * DEG), top = scrY(34 * DEG);
     if (sill < h) {
-      const g = c.createLinearGradient(0, sill, 0, h); g.addColorStop(0, E.day > 0.4 ? '#2a3036' : '#0c0f12'); g.addColorStop(1, E.day > 0.4 ? '#1a1e22' : '#060708');
-      c.fillStyle = g; c.fillRect(0, Math.max(0, sill), w, h - Math.max(0, sill));
+      // the sill gradient only changes with the camera pitch and the day / night colours: keep it between frames
+      const dayK = E.day > 0.4; let G = this._frG;
+      if (!G || G.c !== c || G.sill !== sill || G.h !== h || G.day !== dayK) {
+        const g = c.createLinearGradient(0, sill, 0, h); g.addColorStop(0, dayK ? '#2a3036' : '#0c0f12'); g.addColorStop(1, dayK ? '#1a1e22' : '#060708');
+        G = this._frG = { c, sill, h, day: dayK, g };
+      }
+      c.fillStyle = G.g; c.fillRect(0, Math.max(0, sill), w, h - Math.max(0, sill));
       c.fillStyle = 'rgba(255,255,255,0.08)'; c.fillRect(0, sill, w, 1);
     }
     if (top > 0) { c.fillStyle = dark; c.fillRect(0, 0, w, Math.min(h, top)); }
@@ -25299,13 +25501,17 @@ class Tower {
     c.save();
     c.font = `600 ${Math.round(11 * ui)}px "Plex Mono", ui-monospace, monospace`;
     c.textBaseline = 'bottom';
+    // measured label widths are cached by text (cleared on a UI scale change, now and then in case the font finished loading, or when large)
+    const mw = this._mw;
+    if (this._mwUi !== ui || mw.size > 400 || ++this._mwN > 600) { mw.clear(); this._mwUi = ui; this._mwN = 0; }
     for (const a of world.aircraft) {
       const s = this.screen.get(a.id); if (!s) continue;
       const sel = f.selectedId === a.id;
       const fl = a.alt >= ta ? 'FL' + String(Math.round(a.alt / 100)).padStart(3, '0') : String(Math.round(a.alt / 100)).padStart(3, '0');
       const txt = `${a.callsign} ${a.phase === 'AIR' ? fl : a.phase === 'HOLDING_POINT' ? 'HP' : a.phase === 'LINEUP' ? 'L/U' : Math.round(a.gs) + 'kt'}`;
       const y = s[1] - 10 * ui;
-      c.fillStyle = 'rgba(0,0,0,.45)'; const w = c.measureText(txt).width;
+      c.fillStyle = 'rgba(0,0,0,.45)';
+      let w = mw.get(txt); if (w === undefined) { w = c.measureText(txt).width; mw.set(txt, w); }
       c.fillRect(s[0] - w / 2 - 3, y - 14 * ui, w + 6, 14 * ui + 2);
       c.fillStyle = sel ? '#ffd24a' : a.emergency ? '#ff5a4a' : E.day > 0.5 ? '#e8f2ff' : '#bfe9ff';
       c.textAlign = 'center'; c.fillText(txt, s[0], y);
@@ -25336,12 +25542,14 @@ class Tower {
     const P = (x, y) => this.toScreen(x, y), on = p => p[0] > -40 && p[0] < this.w + 40 && p[1] > -40 && p[1] < this.h + 40;
     const line = (pts, col, w, dash) => {
       if (pts.length < 2) return;
-      c.strokeStyle = col; c.lineWidth = w; c.setLineDash(dash || []); c.beginPath();
-      pts.forEach((p, i) => (i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.stroke(); c.setLineDash([]);
+      c.setLineDash(dash || []); c.beginPath();
+      pts.forEach((p, i) => (i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1])));
+      c.strokeStyle = HALO; c.lineWidth = w + 1.6; c.stroke();   // a darker, wider copy underneath stands in for the old canvas shadow
+      c.strokeStyle = col; c.lineWidth = w; c.stroke(); c.setLineDash([]);
     };
+    const text = (str, x, y) => { c.strokeStyle = HALO_T; c.lineWidth = 3; c.strokeText(str, x, y); c.fillText(str, x, y); };
     c.save();
     c.lineJoin = 'round'; c.lineCap = 'round';
-    c.shadowColor = 'rgba(0,0,0,.75)'; c.shadowBlur = 3;
     c.font = `${Math.round(10 * ui)}px "Plex Mono", ui-monospace, monospace`; c.textBaseline = 'middle';
     // extended centrelines of the ILS runways, with the capture fix at the far end
     for (const e of Object.values(ap.ends)) {
@@ -25351,15 +25559,16 @@ class Tower {
       line([a, b], act ? 'rgba(120,255,170,.8)' : 'rgba(220,235,255,.3)', act ? 1.6 : 1, [10, 7]);
       if (act) for (let n = 2; n < d; n += 2) { const q = P(e.thrX - ux * n, e.thrY - uy * n), t = 4; line([[q[0] - uy * t, q[1] - ux * t], [q[0] + uy * t, q[1] + ux * t]], 'rgba(120,255,170,.8)', 1.2); }
       c.fillStyle = act ? 'rgba(150,255,190,.95)' : 'rgba(220,235,255,.5)'; c.textAlign = 'center';
-      c.fillText(e.id, b[0] - ux * 14, b[1] + uy * 14);
+      text(e.id, b[0] - ux * 14, b[1] + uy * 14);
     }
     // fixes
     c.textAlign = 'left';
     for (const fx of Object.values(ap.fixes)) {
       const p = P(fx.x, fx.y); if (!on(p)) continue;
-      c.strokeStyle = 'rgba(225,238,255,.8)'; c.lineWidth = 1.2; c.beginPath();
-      c.moveTo(p[0], p[1] - 5); c.lineTo(p[0] + 4.5, p[1] + 3.5); c.lineTo(p[0] - 4.5, p[1] + 3.5); c.closePath(); c.stroke();
-      c.fillStyle = 'rgba(225,238,255,.8)'; c.fillText(fx.name, p[0] + 8, p[1]);
+      c.beginPath(); c.moveTo(p[0], p[1] - 5); c.lineTo(p[0] + 4.5, p[1] + 3.5); c.lineTo(p[0] - 4.5, p[1] + 3.5); c.closePath();
+      c.strokeStyle = HALO; c.lineWidth = 3.2; c.stroke();
+      c.strokeStyle = 'rgba(225,238,255,.8)'; c.lineWidth = 1.2; c.stroke();
+      c.fillStyle = 'rgba(225,238,255,.8)'; text(fx.name, p[0] + 8, p[1]);
     }
     // tracks: drawn routes for everyone, the published route for the selected aircraft
     const acPt = a => { const s = this.screen.get(a.id); return s ? [s[0], s[1]] : P(a.x, a.y); };
@@ -25386,11 +25595,13 @@ class Tower {
       if (pl.rwy) endPt = P(ap.ends[pl.rwy].thrX, ap.ends[pl.rwy].thrY); else if (pl.fix) endPt = P(ap.fixes[pl.fix].x, ap.fixes[pl.fix].y);
       pts.push(endPt);
       line(pts, col, 3);
-      c.fillStyle = col; c.beginPath(); c.arc(endPt[0], endPt[1], pl.rwy || pl.fix ? 7 : 4, 0, 7); c.fill();
+      const ar = pl.rwy || pl.fix ? 7 : 4;
+      c.fillStyle = HALO; c.beginPath(); c.arc(endPt[0], endPt[1], ar + 1.5, 0, 7); c.fill();
+      c.fillStyle = col; c.beginPath(); c.arc(endPt[0], endPt[1], ar, 0, 7); c.fill();
       const txt = pl.rwy ? `ILS ${pl.rwy} · cleared to land${pl.via ? ` · via ${pl.via}` : ''}` : pl.fix ? `direct ${pl.fix}` : 'then present heading';
       c.font = `600 ${Math.round(12 * ui)}px "Plex Mono", ui-monospace, monospace`; c.textAlign = 'left';
-      c.fillText(`${pa.callsign} · ${pl.len.toFixed(0)} nm · ${txt}`, endPt[0] + 14, endPt[1] - 8 * ui);
-      if (pl.warn) c.fillText(pl.warn, endPt[0] + 14, endPt[1] + 8 * ui);
+      text(`${pa.callsign} · ${pl.len.toFixed(0)} nm · ${txt}`, endPt[0] + 14, endPt[1] - 8 * ui);
+      if (pl.warn) text(pl.warn, endPt[0] + 14, endPt[1] + 8 * ui);
     }
     c.restore();
   }
@@ -25851,21 +26062,42 @@ const { fmtAlt } = __m("js/sim/phrase.js");
 const { fmtHdg } = __m("js/core/geo.js");
 const STATE_TXT = { INBOUND: 'INB', CONTROL: 'CTL', FINAL: 'FIN', LANDING: 'LDG', LANDED: 'LND', PENDING: 'PND', RELEASED: 'REL', LINEUP: 'L/U', TAKEOFF: 'T/O', AIRBORNE: 'AIR', HANDED: 'H/O' };
 
+// Pure reorder: move `src` to sit just above `dst` (or to the end when dst is null) among `bay` (strips in current order),
+// then renumber the bay's strip.order values. Shared by mouse drag-and-drop and the touch long-press reorder.
+function moveStrip(bay, src, dst) {
+  if (!src || src === dst) return false;
+  const rest = bay.filter(a => a !== src);
+  const i = dst ? rest.indexOf(dst) : -1;
+  rest.splice(i < 0 ? rest.length : i, 0, src);
+  const base = Math.min(...bay.map(a => a.strip.order));
+  rest.forEach((a, k) => { a.strip.order = base + k * 0.001; });
+  return true;
+}
+const HOLD_MS = 380, HOLD_SLOP = 8;   // touch: press and hold this long without moving to pick a strip up
+
 class Strips {
   constructor(game) {
     this.g = game;
     this.t = 0;
     this.drag = null;
     this.key = '';
+    this.touch = null; this.swallowClick = false;
+    window.addEventListener('pointermove', e => this.touchMove(e));
+    window.addEventListener('pointerup', e => this.touchEnd(e, false));
+    window.addEventListener('pointercancel', e => this.touchEnd(e, true));
   }
 
   build() {
+    this.touchCancel();
     const root = $('#strips');
     root.innerHTML = '';
     this.count = h('b', '');
     this.list = h('div#stripList');
     root.append(h('div.ph', h('span', 'Flight strips'), this.count), this.list);
     this.list.addEventListener('dragover', e => e.preventDefault());
+    // touch reorder: once a strip is picked up, the list must not scroll under the finger (touchmove is cancelable until a scroll starts)
+    this.list.addEventListener('touchmove', e => { if (this.touch?.active) e.preventDefault(); }, { passive: false });
+    this.list.addEventListener('contextmenu', e => { if (this.touch) e.preventDefault(); });
     this.nodes = new Map();   // aircraft id -> { el, key }: strips are patched in place, never rebuilt wholesale
     this.bayEls = {};
     this.key = '';
@@ -25955,8 +26187,12 @@ class Strips {
     node.setAttribute('role', 'button');
     const pick = () => { const id = node.acId; if (id != null) { this.g.select(id); this.g.focusCmd(); } };
     // select on press as well as click: a strip patched between mousedown and mouseup would otherwise swallow the click
-    node.addEventListener('pointerdown', e => { if (e.button === 0 && e.pointerType !== 'touch') this.g.select(node.acId); });
-    node.addEventListener('click', pick);
+    node.addEventListener('pointerdown', e => {
+      if (e.pointerType === 'touch') { node.draggable = false; this.touchStart(node, e); return; }   // touch uses press-and-hold reorder, never native DnD
+      node.draggable = true;
+      if (e.button === 0) this.g.select(node.acId);
+    });
+    node.addEventListener('click', e => { if (this.swallowClick) { e.preventDefault(); return; } pick(); });
     node.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
     node.addEventListener('dblclick', () => this.g.centerOn(node.acId));
     node.addEventListener('dragstart', e => { this.drag = { id: node.acId, bay: node.dataset.bay }; node.classList.add('dragging'); e.dataTransfer.effectAllowed = 'move'; try { e.dataTransfer.setData('text/plain', String(node.acId)); } catch (_) { /* ignore */ } });
@@ -25971,20 +26207,77 @@ class Strips {
     return node;
   }
 
-  // Move strip `id` to sit just above strip `beforeId` in its bay, renumbering the bay.
+  // Move strip `id` to sit just above strip `beforeId` in its bay (end of the bay when beforeId is null), renumbering the bay.
   reorder(world, id, beforeId) {
-    const src = world.find(id), dst = world.find(beforeId);
-    if (!src || !dst) return;
-    const bay = this.stripsFor(world)[src.kind].filter(a => a !== src);
-    const i = bay.indexOf(dst);
-    bay.splice(i < 0 ? bay.length : i, 0, src);
-    const base = Math.min(...bay.map(a => a.strip.order));
-    bay.forEach((a, k) => { a.strip.order = base + k * 0.001; });
-    this.g.audio.click();
+    const src = world.find(id), dst = beforeId == null ? null : world.find(beforeId);
+    if (!src || (beforeId != null && !dst)) return;
+    if (moveStrip(this.stripsFor(world)[src.kind], src, dst)) this.g.audio.click();
+  }
+
+  // ---- touch reorder: press and hold a strip, then drag it; HTML5 drag-and-drop never fires for touch ----
+  touchStart(node, e) {
+    this.touchCancel();
+    const t = { node, id: node.acId, bay: node.dataset.bay, pid: e.pointerId, x0: e.clientX, y0: e.clientY, y: e.clientY, active: false, over: null, timer: 0, raf: 0 };
+    t.timer = setTimeout(() => {
+      t.active = true; this.drag = { id: t.id, bay: t.bay };
+      node.classList.add('dragging'); this.list.classList.add('reordering');
+      try { node.setPointerCapture(t.pid); } catch (_) { /* pointer already gone */ }
+      try { navigator.vibrate && navigator.vibrate(12); } catch (_) { /* not supported */ }
+      this.scrollTick(t);
+    }, HOLD_MS);
+    this.touch = t;
+  }
+
+  touchMove(e) {
+    const t = this.touch; if (!t || e.pointerId !== t.pid) return;
+    if (!t.active) { if (Math.hypot(e.clientX - t.x0, e.clientY - t.y0) > HOLD_SLOP) this.touchCancel(); return; }   // a scroll, not a reorder
+    t.y = e.clientY;
+    const over = this.stripAt(e.clientX, e.clientY, t);
+    if (over !== t.over) { t.over?.classList.remove('over'); t.over = over; over?.classList.add('over'); }
+    t.end = !over && this.belowBay(t);
+  }
+
+  touchEnd(e, cancelled) {
+    const t = this.touch; if (!t || e.pointerId !== t.pid) return;
+    if (t.active && !cancelled && this.world) {
+      if (t.over) this.reorder(this.world, t.id, t.over.acId);
+      else if (t.end) this.reorder(this.world, t.id, null);
+      this.swallowClick = true; setTimeout(() => { this.swallowClick = false; }, 400);
+    }
+    this.touchCancel();
+  }
+
+  // the strip of the dragged one's bay under the finger, if any
+  stripAt(x, y, t) {
+    const el = document.elementFromPoint(x, y)?.closest?.('.strip');
+    return el && el !== t.node && el.dataset.bay === t.bay ? el : null;
+  }
+  // finger below the last strip of the bay (and not over another bay's header): drop at the end
+  belowBay(t) {
+    const same = [...this.list.querySelectorAll(`.strip[data-bay="${t.bay}"]`)].filter(n => n !== t.node);
+    const last = same[same.length - 1];
+    return !!last && t.y > last.getBoundingClientRect().bottom && !document.elementFromPoint(this.touch.x0, t.y)?.closest?.('.bay');
+  }
+  // keep the list scrolling while the finger rests near its top or bottom edge
+  scrollTick(t) {
+    if (this.touch !== t || !t.active) return;
+    const r = this.list.getBoundingClientRect(), m = 36;
+    if (t.y < r.top + m) this.list.scrollTop -= 8; else if (t.y > r.bottom - m) this.list.scrollTop += 8;
+    t.raf = requestAnimationFrame(() => this.scrollTick(t));
+  }
+
+  touchCancel() {
+    const t = this.touch; if (!t) return;
+    clearTimeout(t.timer); cancelAnimationFrame(t.raf);
+    t.node.classList.remove('dragging'); t.over?.classList.remove('over');
+    this.list.classList.remove('reordering');
+    try { t.node.releasePointerCapture(t.pid); } catch (_) { /* not captured */ }
+    if (t.active) { this.drag = null; this.key = ''; if (this.world) this.update(this.world, performance.now(), true); }
+    this.touch = null;
   }
 }
 
-return { Strips };
+return { moveStrip, Strips };
 });
 __def("js/ui/training.js", function () {
 // Sidebar "TRAINING · OJTI" panel: who owns each controller task, recent results, and the instructor's
@@ -26356,7 +26649,7 @@ const SETTINGS_UI = [
 const SHORTCUTS = [
   ['Click target / block', 'Select aircraft'], ['Tab / Shift+Tab', 'Next / previous aircraft (or complete)'],
   ['Right-click target', 'Radial menu'], ['Left-drag from target', 'Heading vector (release to issue)'],
-  ['Drag data block', 'Move label · double-click resets'], ['Shift+drag', 'Range/bearing line'],
+  ['Drag data block', 'Move label · double-click resets'], ['Shift+drag · touch: Range button, then drag', 'Range/bearing line'],
   ['Wheel', 'Zoom at cursor'], ['Right/middle drag, drag empty', 'Pan'],
   ['PageUp / PageDown', 'Zoom in / out'], ['Home', 'Re-centre on airport'], ['Alt+1…6', 'Range 10/20/30/40/60/80 nm'],
   ['Space / F9 / Pause', 'Pause'], ['F1', 'This help'], ['F2', 'Tower view'], ['F3', 'Radar style'],
@@ -26525,7 +26818,7 @@ class Menus {
       body.innerHTML = '';
       body.append(h('h2', 'Preset'), h('div', { style: 'display:flex;gap:6px;flex-wrap:wrap' },
         Object.keys(PRESETS).map(k => h('button', { class: 'btn' + (s.preset === k ? ' pri' : ''), onclick: () => { applyPreset(s, k); this.commit(); draw(); } }, k[0].toUpperCase() + k.slice(1))),
-        h('button.btn', { onclick: () => { Object.assign(s, DEFAULTS, { assistOjti: {} }); this.commit(); draw(); } }, 'Reset all')));
+        h('button.btn', { onclick: () => { Object.assign(s, DEFAULTS, { assistOjti: {}, imageryNoticeSeen: s.imageryNoticeSeen }); this.commit(); draw(); } }, 'Reset all')));
       body.append(h('h2', 'Assistance (instructor)'), this.assistUI(draw));
       for (const [title, items] of SETTINGS_UI) {
         const grid = h('div.settings');
@@ -27015,7 +27308,7 @@ __def("js/main.js", function () {
 const { $ } = __m("js/ui/dom.js");
 const { Bus } = __m("js/core/events.js");
 const { fmtHdg, bearing, norm360 } = __m("js/core/geo.js");
-const { loadSettings, saveSettings, applyPreset, loadProgress, saveProgress, addLandings } = __m("js/core/settings.js");
+const { loadSettings, saveSettings, applyPreset, loadProgress, saveProgress, addLandings, imageryNoticeDue, debugHooksAllowed } = __m("js/core/settings.js");
 const { AIRPORTS } = __m("js/data/airports.js");
 const { SCENARIOS, TUTORIAL } = __m("js/data/scenarios.js");
 const { AIRCRAFT_TYPES } = __m("js/data/aircraft.js");
@@ -27140,7 +27433,7 @@ class Game {
     this.training.build(this.world);
     this.radar.center(0, 0); this.radar.setRange(cfg.mode === 'tutorial' ? 32 : 40);
     this.tower?.resetView();
-    window.__atc.world = this.world;
+    if (debugHooksAllowed(location.protocol, location.search)) window.__atc.world = this.world;
   }
 
   wireBus(bus) {
@@ -27250,6 +27543,10 @@ class Game {
     this.towerOn = !this.towerOn;
     if (this.towerOn && this.world) geoPack(this.world.ap.id);   // first open starts the imagery pack download (no-op if loaded/loading)
     if (this.towerOn && this.geoFailed) this.geoNotice();
+    if (this.towerOn && imageryNoticeDue(this.settings, navigator.onLine !== false)) {
+      this.settings.imageryNoticeSeen = true; saveSettings(this.settings);
+      this.menus.toast('Streaming aerial imagery from Esri while online. Disable "Live HD aerial imagery" in Settings to stop.', '', 8000);
+    }
     $('#tower').hidden = !this.towerOn;
     $('#gl').hidden = this.towerOn;
     $('#ov').style.filter = this.towerOn ? 'none' : this.radar.pal.glow;
@@ -27384,7 +27681,7 @@ class Game {
       }
       if (e.button === 1 || e.button === 2) { this.dragView = { ...base, kind: 'pan', target: e.button === 2 ? (this.targetAt(sx, sy) ?? this.radar.labels.hit(sx, sy)) : null }; return; }
       if (e.button !== 0) return;
-      if (e.shiftKey) { const [wx, wy] = this.radar.toWorld(sx, sy); this.dragView = { ...base, kind: 'rbl', wx, wy }; return; }
+      if (e.shiftKey || (touch && this.rblArmed)) { const [wx, wy] = this.radar.toWorld(sx, sy); this.dragView = { ...base, kind: 'rbl', wx, wy }; return; }
       const lid = this.radar.labels.hit(sx, sy);
       const tid = this.targetAt(sx, sy, touch);
       if (tid != null) { this.select(tid); this.dragView = { ...base, kind: 'hdg', id: tid }; }
@@ -27545,6 +27842,10 @@ class Game {
       mk('Cmds', 'Commands for the selected aircraft', () => { if (this.selectedId == null || !this.openRadial(this.selectedId, null, null, !this.coarse())) this.cmds.setMsg('Select an aircraft first', 'err'); }),
       mk('+', 'Zoom in', () => zoom(1.25)), mk('−', 'Zoom out', () => zoom(0.8)), mk('Centre', 'Reset view (Home)', home),
     ];
+    // touch has no Shift key: this toggle turns a one-finger drag into the range/bearing line (pinch and two-finger pan still work)
+    this.rblBtn = mk('Range', 'Range/bearing: drag between two points (Shift+drag)', () => { this.rblArmed = !this.rblArmed; this.rblBtn.setAttribute('aria-pressed', String(this.rblArmed)); this.cmds.setMsg(this.rblArmed ? 'Range/bearing on: drag on the scope, press Range again to finish' : 'Range/bearing off', ''); });
+    this.rblBtn.setAttribute('aria-pressed', 'false');
+    this.scopeBtns.splice(1, 0, this.rblBtn);
     host.prepend(...this.scopeBtns);
     const sync = () => { for (const b of this.scopeBtns) b.hidden = !this.coarse(); };
     sync();
@@ -27611,8 +27912,9 @@ function boot() {
   }
   try {
     const g = new Game();
+    if (!debugHooksAllowed(location.protocol, location.search)) return;
     window.__atc.game = g;
-    // hooks for automated verification
+    // hooks for automated verification (file:// builds and ?debug only)
     window.__atc.start = (mode, opts) => { g.menus.close(); g.start(mode, opts); g.menus.el.hidden = true; g.modalPause = false; };
     window.__atc.fps = () => g.perf.fps;
     window.__atc.frameTimes = () => g.perf.ft.slice();
@@ -27634,5 +27936,6 @@ return {  };
 });
 __m("js/main.js");
 })();</script>
+<script>if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
 </body>
 </html>
